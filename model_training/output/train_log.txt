@@ -1,0 +1,35 @@
+﻿device: cuda
+.\.venv-train\Scripts\python : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN 
+to enable higher rate limits and faster downloads.
+At line:1 char:449
++ ... FFERED="1"; .\.venv-train\Scripts\python -u train.py --splits splits. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+epoch 1 149s
+{'epoch': 1, 'stage': 'head', 'train_loss': 2.7967, 'train_acc_aug': 0.1942, 'val_acc': 0.2348, 'val_macro_f1': 0.2078}
+  saved best
+epoch 2 168s
+{'epoch': 2, 'stage': 'head', 'train_loss': 2.6261, 'train_acc_aug': 0.245, 'val_acc': 0.2614, 'val_macro_f1': 0.216}
+  saved best
+epoch 3 135s
+{'epoch': 3, 'stage': 'head', 'train_loss': 2.5369, 'train_acc_aug': 0.2483, 'val_acc': 0.2917, 'val_macro_f1': 0.2366}
+  saved best
+C:\Users\RoMi kh\Desktop\shahzadi\model_training\train.py:80: UserWarning: Detected call of `lr_scheduler.step()` 
+before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` 
+before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate 
+schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  if sched: sched.step()
+epoch 4 561s
+{'epoch': 4, 'stage': 'finetune', 'train_loss': 2.1954, 'train_acc_aug': 0.32, 'val_acc': 0.3068, 'val_macro_f1': 0.2496}
+  saved best
+epoch 5 505s
+{'epoch': 5, 'stage': 'finetune', 'train_loss': 1.666, 'train_acc_aug': 0.4708, 'val_acc': 0.4053, 'val_macro_f1': 0.3718}
+  saved best
+epoch 6 448s
+{'epoch': 6, 'stage': 'finetune', 'train_loss': 1.2922, 'train_acc_aug': 0.59, 'val_acc': 0.3712, 'val_macro_f1': 0.3407}
+epoch 7 426s
+{'epoch': 7, 'stage': 'finetune', 'train_loss': 1.0837, 'train_acc_aug': 0.6808, 'val_acc': 0.3939, 'val_macro_f1': 0.3549}
+epoch 8 426s
+{'epoch': 8, 'stage': 'finetune', 'train_loss': 0.9332, 'train_acc_aug': 0.7767, 'val_acc': 0.4167, 'val_macro_f1': 0.3358}

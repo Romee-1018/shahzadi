@@ -1,0 +1,8 @@
+torch
+torchvision
+timm>=1.0
+scikit-learn
+pandas
+onnx
+onnxscript
+Pillow

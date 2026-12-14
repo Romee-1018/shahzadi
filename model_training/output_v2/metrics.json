@@ -1,0 +1,182 @@
+{
+  "classes": [
+    "Atopic Dermatitis",
+    "Contact Dermatitis",
+    "Eczema",
+    "Scabies",
+    "Seborrheic Dermatitis",
+    "Tinea Corporis"
+  ],
+  "arch": "tf_efficientnet_b2.ns_jft_in1k",
+  "img_size": 288,
+  "device": "cuda",
+  "best_val_macro_f1": 0.35479954342183445,
+  "train": {
+    "images": 1205,
+    "accuracy": 0.5444,
+    "macro_f1": 0.5176,
+    "per_class": {
+      "Atopic Dermatitis": {
+        "precision": 0.2556390977443609,
+        "recall": 0.68,
+        "f1-score": 0.37158469945355194,
+        "support": 50.0
+      },
+      "Contact Dermatitis": {
+        "precision": 0.5854922279792746,
+        "recall": 0.35093167701863354,
+        "f1-score": 0.4388349514563107,
+        "support": 322.0
+      },
+      "Eczema": {
+        "precision": 0.7121951219512195,
+        "recall": 0.4332344213649852,
+        "f1-score": 0.5387453874538746,
+        "support": 337.0
+      },
+      "Scabies": {
+        "precision": 0.5703125,
+        "recall": 0.9012345679012346,
+        "f1-score": 0.6985645933014354,
+        "support": 243.0
+      },
+      "Seborrheic Dermatitis": {
+        "precision": 0.375,
+        "recall": 0.8727272727272727,
+        "f1-score": 0.5245901639344263,
+        "support": 55.0
+      },
+      "Tinea Corporis": {
+        "precision": 0.5925925925925926,
+        "recall": 0.48484848484848486,
+        "f1-score": 0.5333333333333333,
+        "support": 198.0
+      },
+      "accuracy": 0.5443983402489626,
+      "macro avg": {
+        "precision": 0.5152052567112412,
+        "recall": 0.6204960706434351,
+        "f1-score": 0.5176088548221554,
+        "support": 1205.0
+      },
+      "weighted avg": {
+        "precision": 0.5957381570352189,
+        "recall": 0.5443983402489626,
+        "f1-score": 0.5358049295454006,
+        "support": 1205.0
+      }
+    }
+  },
+  "val": {
+    "images": 264,
+    "accuracy": 0.3977,
+    "macro_f1": 0.3548,
+    "per_class": {
+      "Atopic Dermatitis": {
+        "precision": 0.13333333333333333,
+        "recall": 0.4,
+        "f1-score": 0.2,
+        "support": 10.0
+      },
+      "Contact Dermatitis": {
+        "precision": 0.4888888888888889,
+        "recall": 0.25287356321839083,
+        "f1-score": 0.3333333333333333,
+        "support": 87.0
+      },
+      "Eczema": {
+        "precision": 0.5,
+        "recall": 0.32926829268292684,
+        "f1-score": 0.39705882352941174,
+        "support": 82.0
+      },
+      "Scabies": {
+        "precision": 0.5217391304347826,
+        "recall": 0.8780487804878049,
+        "f1-score": 0.6545454545454545,
+        "support": 41.0
+      },
+      "Seborrheic Dermatitis": {
+        "precision": 0.17391304347826086,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.21052631578947367,
+        "support": 15.0
+      },
+      "Tinea Corporis": {
+        "precision": 0.27906976744186046,
+        "recall": 0.41379310344827586,
+        "f1-score": 0.3333333333333333,
+        "support": 29.0
+      },
+      "accuracy": 0.3977272727272727,
+      "macro avg": {
+        "precision": 0.34949069392952103,
+        "recall": 0.4234417344173442,
+        "f1-score": 0.35479954342183445,
+        "support": 264.0
+      },
+      "weighted avg": {
+        "precision": 0.4430291284942448,
+        "recall": 0.3977272727272727,
+        "f1-score": 0.3909838960957734,
+        "support": 264.0
+      }
+    }
+  },
+  "test": {
+    "images": 241,
+    "accuracy": 0.4357,
+    "macro_f1": 0.3809,
+    "per_class": {
+      "Atopic Dermatitis": {
+        "precision": 0.15384615384615385,
+        "recall": 0.4,
+        "f1-score": 0.2222222222222222,
+        "support": 10.0
+      },
+      "Contact Dermatitis": {
+        "precision": 0.4838709677419355,
+        "recall": 0.22058823529411764,
+        "f1-score": 0.30303030303030304,
+        "support": 68.0
+      },
+      "Eczema": {
+        "precision": 0.19444444444444445,
+        "recall": 0.14893617021276595,
+        "f1-score": 0.1686746987951807,
+        "support": 47.0
+      },
+      "Scabies": {
+        "precision": 0.6625,
+        "recall": 0.8983050847457628,
+        "f1-score": 0.762589928057554,
+        "support": 59.0
+      },
+      "Seborrheic Dermatitis": {
+        "precision": 0.2571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.4090909090909091,
+        "support": 9.0
+      },
+      "Tinea Corporis": {
+        "precision": 0.5151515151515151,
+        "recall": 0.3541666666666667,
+        "f1-score": 0.41975308641975306,
+        "support": 48.0
+      },
+      "accuracy": 0.43568464730290457,
+      "macro avg": {
+        "precision": 0.37782598972115106,
+        "recall": 0.5036660261532188,
+        "f1-score": 0.3808935246026537,
+        "support": 241.0
+      },
+      "weighted avg": {
+        "precision": 0.4552266998977614,
+        "recall": 0.43568464730290457,
+        "f1-score": 0.41318989940671513,
+        "support": 241.0
+      }
+    }
+  }
+}

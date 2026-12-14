@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "SkinAI Detect",
+    "slug": "skinai-detect",
+    "version": "1.0.0",
+    "scheme": "skinaidetect",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "./node_modules/expo-splash-screen/app.plugin.js",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-web-browser",
+      "@react-native-google-signin/google-signin"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.ibrahim.skinaidetect"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b8fe53df-41b5-4b8a-830f-277afe7e351c"
+      }
+    }
+  }
+}

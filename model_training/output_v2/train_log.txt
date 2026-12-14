@@ -1,0 +1,109 @@
+device: cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 1, 'stage': 'head', 'seconds': 49, 'train_loss': 3.1853, 'train_acc_mixed': 0.1633, 'val_acc': 0.1477, 'val_macro_f1': 0.116}
+  saved best (EMA)
+{'epoch': 2, 'stage': 'head', 'seconds': 56, 'train_loss': 3.0269, 'train_acc_mixed': 0.1883, 'val_acc': 0.1667, 'val_macro_f1': 0.1267}
+  saved best (EMA)
+{'epoch': 3, 'stage': 'head', 'seconds': 59, 'train_loss': 2.9707, 'train_acc_mixed': 0.1792, 'val_acc': 0.1856, 'val_macro_f1': 0.142}
+  saved best (EMA)
+C:\Users\RoMi kh\Desktop\shahzadi\model_training\train_v2.py:93: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  if sched: sched.step()
+{'epoch': 4, 'stage': 'finetune', 'seconds': 102, 'train_loss': 2.9974, 'train_acc_mixed': 0.175, 'val_acc': 0.197, 'val_macro_f1': 0.1544}
+  saved best (EMA)
+{'epoch': 5, 'stage': 'finetune', 'seconds': 112, 'train_loss': 2.7121, 'train_acc_mixed': 0.2133, 'val_acc': 0.2273, 'val_macro_f1': 0.1881}
+  saved best (EMA)
+{'epoch': 6, 'stage': 'finetune', 'seconds': 136, 'train_loss': 2.5034, 'train_acc_mixed': 0.2225, 'val_acc': 0.2841, 'val_macro_f1': 0.2393}
+  saved best (EMA)
+{'epoch': 7, 'stage': 'finetune', 'seconds': 132, 'train_loss': 2.3038, 'train_acc_mixed': 0.2333, 'val_acc': 0.2992, 'val_macro_f1': 0.2493}
+  saved best (EMA)
+{'epoch': 8, 'stage': 'finetune', 'seconds': 117, 'train_loss': 2.0491, 'train_acc_mixed': 0.2383, 'val_acc': 0.3182, 'val_macro_f1': 0.2637}
+  saved best (EMA)
+{'epoch': 9, 'stage': 'finetune', 'seconds': 131, 'train_loss': 1.9288, 'train_acc_mixed': 0.2917, 'val_acc': 0.3295, 'val_macro_f1': 0.2785}
+  saved best (EMA)
+{'epoch': 10, 'stage': 'finetune', 'seconds': 140, 'train_loss': 1.844, 'train_acc_mixed': 0.2808, 'val_acc': 0.3485, 'val_macro_f1': 0.2772}
+{'epoch': 11, 'stage': 'finetune', 'seconds': 135, 'train_loss': 1.8058, 'train_acc_mixed': 0.2908, 'val_acc': 0.375, 'val_macro_f1': 0.297}
+  saved best (EMA)
+{'epoch': 12, 'stage': 'finetune', 'seconds': 129, 'train_loss': 1.779, 'train_acc_mixed': 0.315, 'val_acc': 0.375, 'val_macro_f1': 0.2973}
+  saved best (EMA)
+{'epoch': 13, 'stage': 'finetune', 'seconds': 116, 'train_loss': 1.6964, 'train_acc_mixed': 0.3233, 'val_acc': 0.3788, 'val_macro_f1': 0.3088}
+  saved best (EMA)
+{'epoch': 14, 'stage': 'finetune', 'seconds': 122, 'train_loss': 1.6918, 'train_acc_mixed': 0.3325, 'val_acc': 0.3939, 'val_macro_f1': 0.3257}
+  saved best (EMA)
+{'epoch': 15, 'stage': 'finetune', 'seconds': 129, 'train_loss': 1.6785, 'train_acc_mixed': 0.3367, 'val_acc': 0.3674, 'val_macro_f1': 0.3124}
+{'epoch': 16, 'stage': 'finetune', 'seconds': 135, 'train_loss': 1.6663, 'train_acc_mixed': 0.3233, 'val_acc': 0.375, 'val_macro_f1': 0.3299}
+  saved best (EMA)
+{'epoch': 17, 'stage': 'finetune', 'seconds': 132, 'train_loss': 1.6264, 'train_acc_mixed': 0.3575, 'val_acc': 0.3712, 'val_macro_f1': 0.3257}
+{'epoch': 18, 'stage': 'finetune', 'seconds': 131, 'train_loss': 1.649, 'train_acc_mixed': 0.34, 'val_acc': 0.3977, 'val_macro_f1': 0.3548}
+  saved best (EMA)
+{'epoch': 19, 'stage': 'finetune', 'seconds': 124, 'train_loss': 1.6108, 'train_acc_mixed': 0.3308, 'val_acc': 0.3977, 'val_macro_f1': 0.3436}
+{'epoch': 20, 'stage': 'finetune', 'seconds': 131, 'train_loss': 1.5684, 'train_acc_mixed': 0.365, 'val_acc': 0.3788, 'val_macro_f1': 0.3231}
+{'epoch': 21, 'stage': 'finetune', 'seconds': 128, 'train_loss': 1.5738, 'train_acc_mixed': 0.3792, 'val_acc': 0.375, 'val_macro_f1': 0.3238}
+{'epoch': 22, 'stage': 'finetune', 'seconds': 119, 'train_loss': 1.6154, 'train_acc_mixed': 0.3575, 'val_acc': 0.375, 'val_macro_f1': 0.3256}
+{'epoch': 23, 'stage': 'finetune', 'seconds': 120, 'train_loss': 1.5969, 'train_acc_mixed': 0.3717, 'val_acc': 0.3674, 'val_macro_f1': 0.3188}
+{'epoch': 24, 'stage': 'finetune', 'seconds': 115, 'train_loss': 1.5235, 'train_acc_mixed': 0.3958, 'val_acc': 0.3712, 'val_macro_f1': 0.324}
+{'epoch': 25, 'stage': 'finetune', 'seconds': 117, 'train_loss': 1.5455, 'train_acc_mixed': 0.3508, 'val_acc': 0.3712, 'val_macro_f1': 0.3213}
+{'epoch': 26, 'stage': 'finetune', 'seconds': 115, 'train_loss': 1.5571, 'train_acc_mixed': 0.3958, 'val_acc': 0.3674, 'val_macro_f1': 0.3189}
+early stop
+C:\Users\RoMi kh\Desktop\shahzadi\model_training\train_v2.py:154: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.randn(1, 3, a.img, a.img), out / onnx_file, input_names=["image"], output_names=["logits"],
+# SkinDisNet tf_efficientnet_b2.ns_jft_in1k (run 2, anti-overfitting) results
+
+## train (1205 images): accuracy 54.44%, macro-F1 0.518
+```
+                       precision    recall  f1-score   support
+
+    Atopic Dermatitis      0.256     0.680     0.372        50
+   Contact Dermatitis      0.585     0.351     0.439       322
+               Eczema      0.712     0.433     0.539       337
+              Scabies      0.570     0.901     0.699       243
+Seborrheic Dermatitis      0.375     0.873     0.525        55
+       Tinea Corporis      0.593     0.485     0.533       198
+
+             accuracy                          0.544      1205
+            macro avg      0.515     0.620     0.518      1205
+         weighted avg      0.596     0.544     0.536      1205
+```
+
+## val (264 images): accuracy 39.77%, macro-F1 0.355
+```
+                       precision    recall  f1-score   support
+
+    Atopic Dermatitis      0.133     0.400     0.200        10
+   Contact Dermatitis      0.489     0.253     0.333        87
+               Eczema      0.500     0.329     0.397        82
+              Scabies      0.522     0.878     0.655        41
+Seborrheic Dermatitis      0.174     0.267     0.211        15
+       Tinea Corporis      0.279     0.414     0.333        29
+
+             accuracy                          0.398       264
+            macro avg      0.349     0.423     0.355       264
+         weighted avg      0.443     0.398     0.391       264
+```
+
+## test (241 images): accuracy 43.57%, macro-F1 0.381
+```
+                       precision    recall  f1-score   support
+
+    Atopic Dermatitis      0.154     0.400     0.222        10
+   Contact Dermatitis      0.484     0.221     0.303        68
+               Eczema      0.194     0.149     0.169        47
+              Scabies      0.662     0.898     0.763        59
+Seborrheic Dermatitis      0.257     1.000     0.409         9
+       Tinea Corporis      0.515     0.354     0.420        48
+
+             accuracy                          0.436       241
+            macro avg      0.378     0.504     0.381       241
+         weighted avg      0.455     0.436     0.413       241
+```
+
+Test confusion matrix (rows = true, columns = predicted):
+```
+                       Atopic Dermatitis  Contact Dermatitis  Eczema  Scabies  Seborrheic Dermatitis  Tinea Corporis
+Atopic Dermatitis                      4                   0       0        2                      2               2
+Contact Dermatitis                     4                  15      26        9                      3              11
+Eczema                                 6                  10       7       12                      9               3
+Scabies                                3                   0       1       53                      2               0
+Seborrheic Dermatitis                  0                   0       0        0                      9               0
+Tinea Corporis                         9                   6       2        4                     10              17
+```
+
