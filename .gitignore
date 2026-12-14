@@ -1,0 +1,41 @@
+# Python / virtual environments
+.venv*/
+**/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Node / Expo / Android build output
+node_modules/
+.expo/
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+
+# Databases (local accounts and scan history)
+*.db
+myapp/myapp_backup/backend/data/
+model_training/run_data/
+
+# Secrets: never commit env files (example files are fine)
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+
+# Large or reproducible data (recreate with model_training/make_split.py)
+model_training/raw_images/
+model_training/dataset_used/
+model_training/output_v2_debug/
+model_training/output_debug/
+model_training/output/skin_efficientnet_b4_best_backup.pt
+model_training/improve/*.npy
+model_training/improve/*.npz
+
+# Local scratch
+*.bak
+model_training/npm_ci_log.txt
+model_training/output_debug_log.txt
+model_training/v2_debug_log.txt

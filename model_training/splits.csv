@@ -1,0 +1,1711 @@
+Folder_name,Patient_id,Image_id,Age,Sex,Leision_location,Diagnosis,path,split
+Atopic Dermatitis (AD),P_001,AD (1),14.0,Female,Hand,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (1).jpg,train
+Atopic Dermatitis (AD),P_001,AD (2),14.0,Female,Hand,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (2).jpg,train
+Atopic Dermatitis (AD),P_001,AD (3),14.0,Female,Finger,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (3).jpg,train
+Atopic Dermatitis (AD),P_001,AD (4),14.0,Female,Finger,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (4).jpg,train
+Atopic Dermatitis (AD),P_001,AD (5),14.0,Female,Hand,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (5).jpg,train
+Atopic Dermatitis (AD),P_002,AD (6),2.1,Male,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (6).jpg,train
+Atopic Dermatitis (AD),P_002,AD (7),2.1,Male,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (7).jpg,train
+Atopic Dermatitis (AD),P_003,AD (8),23.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (8).jpg,train
+Atopic Dermatitis (AD),P_003,AD (9),23.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (9).jpg,train
+Atopic Dermatitis (AD),P_003,AD (10),23.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (10).jpg,train
+Atopic Dermatitis (AD),P_004,AD (11),1.0,Female,Leg,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (11).jpg,val
+Atopic Dermatitis (AD),P_004,AD (12),1.0,Female,Leg,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (12).jpg,val
+Atopic Dermatitis (AD),P_004,AD (13),1.0,Female,Leg,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (13).jpg,val
+Atopic Dermatitis (AD),P_004,AD (14),1.0,Female,Leg,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (14).jpg,val
+Atopic Dermatitis (AD),P_005,AD (15),8.0,Female,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (15).jpg,train
+Atopic Dermatitis (AD),P_005,AD (16),8.0,Female,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (16).jpg,train
+Atopic Dermatitis (AD),P_005,AD (17),8.0,Female,Arm & Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (17).jpg,train
+Atopic Dermatitis (AD),P_005,AD (18),8.0,Female,Arm & Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (18).jpg,train
+Atopic Dermatitis (AD),P_005,AD (19),8.0,Female,Arm & Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (19).jpg,train
+Atopic Dermatitis (AD),P_005,AD (20),8.0,Female,Arm & Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (20).jpg,train
+Atopic Dermatitis (AD),P_005,AD (21),8.0,Female,Arm & Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (21).jpg,train
+Atopic Dermatitis (AD),P_006,AD (22),9.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (22).jpg,train
+Atopic Dermatitis (AD),P_006,AD (23),9.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (23).jpg,train
+Atopic Dermatitis (AD),P_006,AD (24),9.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (24).jpg,train
+Atopic Dermatitis (AD),P_006,AD (25),9.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (25).jpg,train
+Atopic Dermatitis (AD),P_007,AD (26),0.4,Male,Face,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (26).jpg,val
+Atopic Dermatitis (AD),P_008,AD (27),32.0,Female,Forehead,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (27).jpg,test
+Atopic Dermatitis (AD),P_008,AD (28),32.0,Female,Forehead,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (28).jpg,test
+Atopic Dermatitis (AD),P_009,AD (29),1.5,Male,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (29).jpg,train
+Atopic Dermatitis (AD),P_010,AD (30),2.5,Male,Palm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (30).jpg,train
+Atopic Dermatitis (AD),P_010,AD (31),2.5,Male,Palm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (31).jpg,train
+Atopic Dermatitis (AD),P_010,AD (32),2.5,Male,Palm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (32).jpg,train
+Atopic Dermatitis (AD),P_010,AD (33),2.5,Male,Palm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (33).jpg,train
+Atopic Dermatitis (AD),P_010,AD (34),2.5,Male,Back,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (34).jpg,train
+Atopic Dermatitis (AD),P_010,AD (35),2.5,Male,Face,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (35).jpg,train
+Atopic Dermatitis (AD),P_010,AD (36),2.5,Male,Face,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (36).jpg,train
+Atopic Dermatitis (AD),P_011,AD (37),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (37).jpg,test
+Atopic Dermatitis (AD),P_011,AD (38),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (38).jpg,test
+Atopic Dermatitis (AD),P_011,AD (39),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (39).jpg,test
+Atopic Dermatitis (AD),P_011,AD (40),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (40).jpg,test
+Atopic Dermatitis (AD),P_011,AD (41),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (41).jpg,test
+Atopic Dermatitis (AD),P_011,AD (42),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (42).jpg,test
+Atopic Dermatitis (AD),P_011,AD (43),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (43).jpg,test
+Atopic Dermatitis (AD),P_011,AD (44),42.0,Female,Leg,Atopic Dermatitis,dataset_used/test/Atopic Dermatitis/AD (44).jpg,test
+Atopic Dermatitis (AD),P_012,AD (45),30.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (45).jpg,train
+Atopic Dermatitis (AD),P_012,AD (46),30.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (46).jpg,train
+Atopic Dermatitis (AD),P_012,AD (47),30.0,Female,Arm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (47).jpg,train
+Atopic Dermatitis (AD),P_012,AD (48),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (48).jpg,train
+Atopic Dermatitis (AD),P_012,AD (49),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (49).jpg,train
+Atopic Dermatitis (AD),P_012,AD (50),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (50).jpg,train
+Atopic Dermatitis (AD),P_012,AD (51),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (51).jpg,train
+Atopic Dermatitis (AD),P_012,AD (52),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (52).jpg,train
+Atopic Dermatitis (AD),P_012,AD (53),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (53).jpg,train
+Atopic Dermatitis (AD),P_012,AD (54),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (54).jpg,train
+Atopic Dermatitis (AD),P_012,AD (55),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (55).jpg,train
+Atopic Dermatitis (AD),P_012,AD (56),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (56).jpg,train
+Atopic Dermatitis (AD),P_013,AD (57),11.0,Male,Forearm,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (57).jpg,val
+Atopic Dermatitis (AD),P_013,AD (58),11.0,Male,Forearm,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (58).jpg,val
+Atopic Dermatitis (AD),P_013,AD (59),11.0,Male,Hand,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (59).jpg,val
+Atopic Dermatitis (AD),P_013,AD (60),11.0,Male,Arm,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (60).jpg,val
+Atopic Dermatitis (AD),P_013,AD (61),11.0,Male,Arm,Atopic Dermatitis,dataset_used/val/Atopic Dermatitis/AD (61).jpg,val
+Atopic Dermatitis (AD),P_014,AD (62),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (62).jpg,train
+Atopic Dermatitis (AD),P_014,AD (63),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (63).jpg,train
+Atopic Dermatitis (AD),P_014,AD (64),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (64).jpg,train
+Atopic Dermatitis (AD),P_014,AD (65),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (65).jpg,train
+Atopic Dermatitis (AD),P_014,AD (66),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (66).jpg,train
+Atopic Dermatitis (AD),P_014,AD (67),30.0,Female,Forearm,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (67).jpg,train
+Atopic Dermatitis (AD),P_015,AD (68),2.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (68).jpg,train
+Atopic Dermatitis (AD),P_015,AD (69),2.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (69).jpg,train
+Atopic Dermatitis (AD),P_015,AD (70),2.0,Male,Leg,Atopic Dermatitis,dataset_used/train/Atopic Dermatitis/AD (70).jpg,train
+Contact Dermatitis (CD),P_016,CD (1),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (1).jpg,train
+Contact Dermatitis (CD),P_016,CD (2),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (2).jpg,train
+Contact Dermatitis (CD),P_016,CD (3),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (3).jpg,train
+Contact Dermatitis (CD),P_016,CD (4),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (4).jpg,train
+Contact Dermatitis (CD),P_017,CD (5),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (5).jpg,test
+Contact Dermatitis (CD),P_017,CD (6),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (6).jpg,test
+Contact Dermatitis (CD),P_017,CD (7),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (7).jpg,test
+Contact Dermatitis (CD),P_017,CD (8),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (8).jpg,test
+Contact Dermatitis (CD),P_017,CD (9),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (9).jpg,test
+Contact Dermatitis (CD),P_017,CD (10),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (10).jpg,test
+Contact Dermatitis (CD),P_017,CD (11),50.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (11).jpg,test
+Contact Dermatitis (CD),P_018,CD (12),12.0,Male,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (12).jpg,test
+Contact Dermatitis (CD),P_018,CD (13),12.0,Male,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (13).jpg,test
+Contact Dermatitis (CD),P_018,CD (14),12.0,Male,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (14).jpg,test
+Contact Dermatitis (CD),P_019,CD (15),40.0,Female,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (15).jpg,train
+Contact Dermatitis (CD),P_019,CD (16),40.0,Female,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (16).jpg,train
+Contact Dermatitis (CD),P_019,CD (17),40.0,Female,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (17).jpg,train
+Contact Dermatitis (CD),P_019,CD (18),40.0,Female,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (18).jpg,train
+Contact Dermatitis (CD),P_019,CD (19),40.0,Female,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (19).jpg,train
+Contact Dermatitis (CD),P_020,CD (20),36.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (20).jpg,train
+Contact Dermatitis (CD),P_020,CD (21),36.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (21).jpg,train
+Contact Dermatitis (CD),P_020,CD (22),36.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (22).jpg,train
+Contact Dermatitis (CD),P_021,CD (23),3.0,Female,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (23).jpg,train
+Contact Dermatitis (CD),P_021,CD (24),3.0,Female,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (24).jpg,train
+Contact Dermatitis (CD),P_021,CD (25),3.0,Female,Finger and Nail,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (25).jpg,train
+Contact Dermatitis (CD),P_022,CD (26),65.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (26).jpg,train
+Contact Dermatitis (CD),P_022,CD (27),65.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (27).jpg,train
+Contact Dermatitis (CD),P_022,CD (28),65.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (28).jpg,train
+Contact Dermatitis (CD),P_022,CD (29),65.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (29).jpg,train
+Contact Dermatitis (CD),P_022,CD (30),65.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (30).jpg,train
+Contact Dermatitis (CD),P_023,CD (31),26.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (31).jpg,train
+Contact Dermatitis (CD),P_023,CD (32),26.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (32).jpg,train
+Contact Dermatitis (CD),P_023,CD (33),26.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (33).jpg,train
+Contact Dermatitis (CD),P_023,CD (34),26.0,Female,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (34).jpg,train
+Contact Dermatitis (CD),P_023,CD (35),26.0,Female,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (35).jpg,train
+Contact Dermatitis (CD),P_023,CD (36),26.0,Female,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (36).jpg,train
+Contact Dermatitis (CD),P_023,CD (37),26.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (37).jpg,train
+Contact Dermatitis (CD),P_024,CD (38),70.0,Male,Leg (Shin) & Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (38).jpg,train
+Contact Dermatitis (CD),P_024,CD (39),70.0,Male,Leg (Shin) & Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (39).jpg,train
+Contact Dermatitis (CD),P_024,CD (40),70.0,Male,Leg (Shin) & Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (40).jpg,train
+Contact Dermatitis (CD),P_025,CD (41),0.7,Male,Cheek,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (41).jpg,train
+Contact Dermatitis (CD),P_025,CD (42),0.7,Male,Cheek,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (42).jpg,train
+Contact Dermatitis (CD),P_025,CD (43),0.7,Male,Cheek,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (43).jpg,train
+Contact Dermatitis (CD),P_026,CD (44),4.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (44).jpg,train
+Contact Dermatitis (CD),P_026,CD (45),4.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (45).jpg,train
+Contact Dermatitis (CD),P_027,CD (46),5.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (46).jpg,train
+Contact Dermatitis (CD),P_027,CD (47),5.0,Male,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (47).jpg,train
+Contact Dermatitis (CD),P_027,CD (48),5.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (48).jpg,train
+Contact Dermatitis (CD),P_027,CD (49),5.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (49).jpg,train
+Contact Dermatitis (CD),P_027,CD (50),5.0,Male,Hand & Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (50).jpg,train
+Contact Dermatitis (CD),P_028,CD (51),35.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (51).jpg,train
+Contact Dermatitis (CD),P_029,CD (52),7.0,Female,Underarm & Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (52).jpg,train
+Contact Dermatitis (CD),P_029,CD (53),7.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (53).jpg,train
+Contact Dermatitis (CD),P_028,CD (54),35.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (54).jpg,train
+Contact Dermatitis (CD),P_030,CD (55),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (55).jpg,val
+Contact Dermatitis (CD),P_030,CD (56),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (56).jpg,val
+Contact Dermatitis (CD),P_030,CD (57),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (57).jpg,val
+Contact Dermatitis (CD),P_030,CD (58),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (58).jpg,val
+Contact Dermatitis (CD),P_030,CD (59),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (59).jpg,val
+Contact Dermatitis (CD),P_030,CD (60),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (60).jpg,val
+Contact Dermatitis (CD),P_031,CD (61),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (61).jpg,train
+Contact Dermatitis (CD),P_031,CD (62),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (62).jpg,train
+Contact Dermatitis (CD),P_031,CD (63),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (63).jpg,train
+Contact Dermatitis (CD),P_031,CD (64),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (64).jpg,train
+Contact Dermatitis (CD),P_031,CD (65),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (65).jpg,train
+Contact Dermatitis (CD),P_031,CD (66),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (66).jpg,train
+Contact Dermatitis (CD),P_032,CD (67),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (67).jpg,train
+Contact Dermatitis (CD),P_032,CD (68),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (68).jpg,train
+Contact Dermatitis (CD),P_032,CD (69),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (69).jpg,train
+Contact Dermatitis (CD),P_032,CD (70),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (70).jpg,train
+Contact Dermatitis (CD),P_032,CD (71),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (71).jpg,train
+Contact Dermatitis (CD),P_032,CD (72),6.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (72).jpg,train
+Contact Dermatitis (CD),P_033,CD (73),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (73).jpg,train
+Contact Dermatitis (CD),P_033,CD (74),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (74).jpg,train
+Contact Dermatitis (CD),P_033,CD (75),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (75).jpg,train
+Contact Dermatitis (CD),P_033,CD (76),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (76).jpg,train
+Contact Dermatitis (CD),P_033,CD (77),17.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (77).jpg,train
+Contact Dermatitis (CD),P_033,CD (78),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (78).jpg,train
+Contact Dermatitis (CD),P_033,CD (79),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (79).jpg,train
+Contact Dermatitis (CD),P_033,CD (80),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (80).jpg,train
+Contact Dermatitis (CD),P_033,CD (81),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (81).jpg,train
+Contact Dermatitis (CD),P_033,CD (82),17.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (82).jpg,train
+Contact Dermatitis (CD),P_034,CD (83),35.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (83).jpg,train
+Contact Dermatitis (CD),P_034,CD (84),35.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (84).jpg,train
+Contact Dermatitis (CD),P_035,CD (85),2.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (85).jpg,train
+Contact Dermatitis (CD),P_035,CD (86),2.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (86).jpg,train
+Contact Dermatitis (CD),P_036,CD (87),22.0,Female,Cheek,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (87).jpg,test
+Contact Dermatitis (CD),P_037,CD (88),23.0,Female,Foot,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (88).jpg,val
+Contact Dermatitis (CD),P_037,CD (89),23.0,Female,Foot,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (89).jpg,val
+Contact Dermatitis (CD),P_037,CD (90),23.0,Female,Foot,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (90).jpg,val
+Contact Dermatitis (CD),P_038,CD (91),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (91).jpg,train
+Contact Dermatitis (CD),P_038,CD (92),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (92).jpg,train
+Contact Dermatitis (CD),P_038,CD (93),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (93).jpg,train
+Contact Dermatitis (CD),P_038,CD (94),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (94).jpg,train
+Contact Dermatitis (CD),P_038,CD (95),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (95).jpg,train
+Contact Dermatitis (CD),P_038,CD (96),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (96).jpg,train
+Contact Dermatitis (CD),P_039,CD (97),40.0,Female,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (97).jpg,val
+Contact Dermatitis (CD),P_039,CD (98),40.0,Female,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (98).jpg,val
+Contact Dermatitis (CD),P_038,CD (99),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (99).jpg,train
+Contact Dermatitis (CD),P_038,CD (100),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (100).jpg,train
+Contact Dermatitis (CD),P_038,CD (101),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (101).jpg,train
+Contact Dermatitis (CD),P_038,CD (102),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (102).jpg,train
+Contact Dermatitis (CD),P_040,CD (103),19.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (103).jpg,train
+Contact Dermatitis (CD),P_041,CD (104),6.0,Female,Underarm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (104).jpg,train
+Contact Dermatitis (CD),P_042,CD (105),50.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (105).jpg,train
+Contact Dermatitis (CD),P_042,CD (106),50.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (106).jpg,train
+Contact Dermatitis (CD),P_042,CD (107),50.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (107).jpg,train
+Contact Dermatitis (CD),P_042,CD (108),50.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (108).jpg,train
+Contact Dermatitis (CD),P_043,CD (109),20.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (109).jpg,train
+Contact Dermatitis (CD),P_043,CD (110),20.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (110).jpg,train
+Contact Dermatitis (CD),P_043,CD (111),20.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (111).jpg,train
+Contact Dermatitis (CD),P_043,CD (112),20.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (112).jpg,train
+Contact Dermatitis (CD),P_043,CD (113),20.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (113).jpg,train
+Contact Dermatitis (CD),P_044,CD (114),13.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (114).jpg,train
+Contact Dermatitis (CD),P_045,CD (115),21.0,Female,Hand,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (115).jpg,val
+Contact Dermatitis (CD),P_045,CD (116),21.0,Female,Hand,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (116).jpg,val
+Contact Dermatitis (CD),P_045,CD (117),21.0,Female,Hand,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (117).jpg,val
+Contact Dermatitis (CD),P_046,CD (118),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (118).jpg,train
+Contact Dermatitis (CD),P_046,CD (119),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (119).jpg,train
+Contact Dermatitis (CD),P_046,CD (120),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (120).jpg,train
+Contact Dermatitis (CD),P_046,CD (121),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (121).jpg,train
+Contact Dermatitis (CD),P_046,CD (122),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (122).jpg,train
+Contact Dermatitis (CD),P_046,CD (123),8.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (123).jpg,train
+Contact Dermatitis (CD),P_047,CD (124),17.0,Male,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (124).jpg,train
+Contact Dermatitis (CD),P_047,CD (125),17.0,Male,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (125).jpg,train
+Contact Dermatitis (CD),P_047,CD (126),17.0,Male,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (126).jpg,train
+Contact Dermatitis (CD),P_048,CD (127),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (127).jpg,test
+Contact Dermatitis (CD),P_048,CD (128),11.0,Male,Cheek,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (128).jpg,test
+Contact Dermatitis (CD),P_048,CD (129),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (129).jpg,test
+Contact Dermatitis (CD),P_048,CD (130),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (130).jpg,test
+Contact Dermatitis (CD),P_048,CD (131),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (131).jpg,test
+Contact Dermatitis (CD),P_048,CD (132),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (132).jpg,test
+Contact Dermatitis (CD),P_048,CD (133),11.0,Male,Ear,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (133).jpg,test
+Contact Dermatitis (CD),P_049,CD (134),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (134).jpg,train
+Contact Dermatitis (CD),P_049,CD (135),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (135).jpg,train
+Contact Dermatitis (CD),P_049,CD (136),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (136).jpg,train
+Contact Dermatitis (CD),P_049,CD (137),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (137).jpg,train
+Contact Dermatitis (CD),P_049,CD (138),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (138).jpg,train
+Contact Dermatitis (CD),P_049,CD (139),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (139).jpg,train
+Contact Dermatitis (CD),P_049,CD (140),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (140).jpg,train
+Contact Dermatitis (CD),P_049,CD (141),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (141).jpg,train
+Contact Dermatitis (CD),P_049,CD (142),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (142).jpg,train
+Contact Dermatitis (CD),P_049,CD (143),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (143).jpg,train
+Contact Dermatitis (CD),P_049,CD (144),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (144).jpg,train
+Contact Dermatitis (CD),P_049,CD (145),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (145).jpg,train
+Contact Dermatitis (CD),P_049,CD (146),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (146).jpg,train
+Contact Dermatitis (CD),P_049,CD (147),12.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (147).jpg,train
+Contact Dermatitis (CD),P_050,CD (148),38.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (148).jpg,train
+Contact Dermatitis (CD),P_050,CD (149),38.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (149).jpg,train
+Contact Dermatitis (CD),P_050,CD (150),38.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (150).jpg,train
+Contact Dermatitis (CD),P_050,CD (151),38.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (151).jpg,train
+Contact Dermatitis (CD),P_051,CD (152),26.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (152).jpg,train
+Contact Dermatitis (CD),P_051,CD (153),26.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (153).jpg,train
+Contact Dermatitis (CD),P_051,CD (154),26.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (154).jpg,train
+Contact Dermatitis (CD),P_051,CD (155),26.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (155).jpg,train
+Contact Dermatitis (CD),P_052,CD (156),3.0,Male,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (156).jpg,train
+Contact Dermatitis (CD),P_052,CD (157),3.0,Male,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (157).jpg,train
+Contact Dermatitis (CD),P_053,CD (158),1.4,Male,Cheek,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (158).jpg,test
+Contact Dermatitis (CD),P_053,CD (159),1.4,Male,Cheek,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (159).jpg,test
+Contact Dermatitis (CD),P_054,CD (160),55.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (160).jpg,train
+Contact Dermatitis (CD),P_054,CD (161),55.0,Female,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (161).jpg,train
+Contact Dermatitis (CD),P_054,CD (162),55.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (162).jpg,train
+Contact Dermatitis (CD),P_054,CD (163),55.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (163).jpg,train
+Contact Dermatitis (CD),P_054,CD (164),55.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (164).jpg,train
+Contact Dermatitis (CD),P_054,CD (165),55.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (165).jpg,train
+Contact Dermatitis (CD),P_055,CD (166),34.0,Female,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (166).jpg,train
+Contact Dermatitis (CD),P_055,CD (167),34.0,Female,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (167).jpg,train
+Contact Dermatitis (CD),P_055,CD (168),34.0,Female,Neck,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (168).jpg,train
+Contact Dermatitis (CD),P_056,CD (169),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (169).jpg,train
+Contact Dermatitis (CD),P_056,CD (170),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (170).jpg,train
+Contact Dermatitis (CD),P_056,CD (171),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (171).jpg,train
+Contact Dermatitis (CD),P_056,CD (172),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (172).jpg,train
+Contact Dermatitis (CD),P_056,CD (173),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (173).jpg,train
+Contact Dermatitis (CD),P_056,CD (174),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (174).jpg,train
+Contact Dermatitis (CD),P_056,CD (175),22.0,Male,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (175).jpg,train
+Contact Dermatitis (CD),P_057,CD (176),30.0,Female,Arm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (176).jpg,test
+Contact Dermatitis (CD),P_057,CD (177),30.0,Female,Arm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (177).jpg,test
+Contact Dermatitis (CD),P_058,CD (178),13.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (178).jpg,train
+Contact Dermatitis (CD),P_058,CD (179),13.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (179).jpg,train
+Contact Dermatitis (CD),P_058,CD (180),13.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (180).jpg,train
+Contact Dermatitis (CD),P_058,CD (181),13.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (181).jpg,train
+Contact Dermatitis (CD),P_058,CD (182),13.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (182).jpg,train
+Contact Dermatitis (CD),P_059,CD (183),27.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (183).jpg,train
+Contact Dermatitis (CD),P_059,CD (184),27.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (184).jpg,train
+Contact Dermatitis (CD),P_059,CD (185),27.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (185).jpg,train
+Contact Dermatitis (CD),P_060,CD (186),13.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (186).jpg,train
+Contact Dermatitis (CD),P_060,CD (187),13.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (187).jpg,train
+Contact Dermatitis (CD),P_060,CD (188),13.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (188).jpg,train
+Contact Dermatitis (CD),P_060,CD (189),13.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (189).jpg,train
+Contact Dermatitis (CD),P_061,CD (190),26.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (190).jpg,train
+Contact Dermatitis (CD),P_061,CD (191),26.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (191).jpg,train
+Contact Dermatitis (CD),P_061,CD (192),26.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (192).jpg,train
+Contact Dermatitis (CD),P_061,CD (193),26.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (193).jpg,train
+Contact Dermatitis (CD),P_061,CD (194),26.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (194).jpg,train
+Contact Dermatitis (CD),P_062,CD (195),45.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (195).jpg,val
+Contact Dermatitis (CD),P_062,CD (196),45.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (196).jpg,val
+Contact Dermatitis (CD),P_062,CD (197),45.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (197).jpg,val
+Contact Dermatitis (CD),P_063,CD (198),35.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (198).jpg,train
+Contact Dermatitis (CD),P_064,CD (199),52.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (199).jpg,test
+Contact Dermatitis (CD),P_064,CD (200),52.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (200).jpg,test
+Contact Dermatitis (CD),P_064,CD (201),52.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (201).jpg,test
+Contact Dermatitis (CD),P_064,CD (202),52.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (202).jpg,test
+Contact Dermatitis (CD),P_064,CD (203),52.0,Male,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (203).jpg,test
+Contact Dermatitis (CD),P_065,CD (204),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (204).jpg,train
+Contact Dermatitis (CD),P_065,CD (205),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (205).jpg,train
+Contact Dermatitis (CD),P_065,CD (206),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (206).jpg,train
+Contact Dermatitis (CD),P_065,CD (207),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (207).jpg,train
+Contact Dermatitis (CD),P_065,CD (208),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (208).jpg,train
+Contact Dermatitis (CD),P_065,CD (209),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (209).jpg,train
+Contact Dermatitis (CD),P_065,CD (210),60.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (210).jpg,train
+Contact Dermatitis (CD),P_066,CD (211),25.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (211).jpg,test
+Contact Dermatitis (CD),P_066,CD (212),25.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (212).jpg,test
+Contact Dermatitis (CD),P_067,CD (213),8.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (213).jpg,train
+Contact Dermatitis (CD),P_067,CD (214),8.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (214).jpg,train
+Contact Dermatitis (CD),P_068,CD (215),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (215).jpg,val
+Contact Dermatitis (CD),P_068,CD (216),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (216).jpg,val
+Contact Dermatitis (CD),P_068,CD (217),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (217).jpg,val
+Contact Dermatitis (CD),P_068,CD (218),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (218).jpg,val
+Contact Dermatitis (CD),P_068,CD (219),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (219).jpg,val
+Contact Dermatitis (CD),P_068,CD (220),26.0,Female,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (220).jpg,val
+Contact Dermatitis (CD),P_068,CD (221),26.0,Female,Forehead,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (221).jpg,val
+Contact Dermatitis (CD),P_068,CD (222),26.0,Female,Forehead,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (222).jpg,val
+Contact Dermatitis (CD),P_069,CD (223),20.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (223).jpg,train
+Contact Dermatitis (CD),P_069,CD (224),20.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (224).jpg,train
+Contact Dermatitis (CD),P_069,CD (225),20.0,Female,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (225).jpg,train
+Contact Dermatitis (CD),P_070,CD (226),6.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (226).jpg,val
+Contact Dermatitis (CD),P_070,CD (227),6.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (227).jpg,val
+Contact Dermatitis (CD),P_070,CD (228),6.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (228).jpg,val
+Contact Dermatitis (CD),P_071,CD (229),12.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (229).jpg,train
+Contact Dermatitis (CD),P_071,CD (230),12.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (230).jpg,train
+Contact Dermatitis (CD),P_071,CD (231),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (231).jpg,train
+Contact Dermatitis (CD),P_071,CD (232),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (232).jpg,train
+Contact Dermatitis (CD),P_071,CD (233),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (233).jpg,train
+Contact Dermatitis (CD),P_071,CD (234),12.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (234).jpg,train
+Contact Dermatitis (CD),P_071,CD (235),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (235).jpg,train
+Contact Dermatitis (CD),P_071,CD (236),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (236).jpg,train
+Contact Dermatitis (CD),P_071,CD (237),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (237).jpg,train
+Contact Dermatitis (CD),P_071,CD (238),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (238).jpg,train
+Contact Dermatitis (CD),P_072,CD (239),6.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (239).jpg,train
+Contact Dermatitis (CD),P_072,CD (240),6.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (240).jpg,train
+Contact Dermatitis (CD),P_072,CD (241),6.0,Male,Palm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (241).jpg,train
+Contact Dermatitis (CD),P_073,CD (242),18.0,Female,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (242).jpg,test
+Contact Dermatitis (CD),P_073,CD (243),18.0,Female,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (243).jpg,test
+Contact Dermatitis (CD),P_073,CD (244),18.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (244).jpg,test
+Contact Dermatitis (CD),P_073,CD (245),18.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (245).jpg,test
+Contact Dermatitis (CD),P_073,CD (246),18.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (246).jpg,test
+Contact Dermatitis (CD),P_073,CD (247),18.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (247).jpg,test
+Contact Dermatitis (CD),P_073,CD (248),18.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (248).jpg,test
+Contact Dermatitis (CD),P_074,CD (249),6.0,Female,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (249).jpg,test
+Contact Dermatitis (CD),P_074,CD (250),6.0,Female,Foot,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (250).jpg,test
+Contact Dermatitis (CD),P_075,CD (251),50.0,Male,Toe,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (251).jpg,test
+Contact Dermatitis (CD),P_075,CD (252),50.0,Male,Toe,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (252).jpg,test
+Contact Dermatitis (CD),P_075,CD (253),50.0,Male,Toe,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (253).jpg,test
+Contact Dermatitis (CD),P_076,CD (254),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (254).jpg,train
+Contact Dermatitis (CD),P_076,CD (255),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (255).jpg,train
+Contact Dermatitis (CD),P_076,CD (256),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (256).jpg,train
+Contact Dermatitis (CD),P_076,CD (257),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (257).jpg,train
+Contact Dermatitis (CD),P_076,CD (258),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (258).jpg,train
+Contact Dermatitis (CD),P_076,CD (259),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (259).jpg,train
+Contact Dermatitis (CD),P_077,CD (260),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (260).jpg,test
+Contact Dermatitis (CD),P_077,CD (261),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (261).jpg,test
+Contact Dermatitis (CD),P_077,CD (262),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (262).jpg,test
+Contact Dermatitis (CD),P_077,CD (263),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (263).jpg,test
+Contact Dermatitis (CD),P_077,CD (264),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (264).jpg,test
+Contact Dermatitis (CD),P_077,CD (265),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (265).jpg,test
+Contact Dermatitis (CD),P_077,CD (266),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (266).jpg,test
+Contact Dermatitis (CD),P_077,CD (267),65.0,Female,Finger,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (267).jpg,test
+Contact Dermatitis (CD),P_077,CD (268),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (268).jpg,test
+Contact Dermatitis (CD),P_077,CD (269),65.0,Female,Finger,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (269).jpg,test
+Contact Dermatitis (CD),P_077,CD (270),65.0,Female,Finger,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (270).jpg,test
+Contact Dermatitis (CD),P_077,CD (271),65.0,Female,Palm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (271).jpg,test
+Contact Dermatitis (CD),P_078,CD (272),70.0,Male,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (272).jpg,train
+Contact Dermatitis (CD),P_078,CD (273),70.0,Male,Lip,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (273).jpg,train
+Contact Dermatitis (CD),P_079,CD (274),16.0,Female,Arm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (274).jpg,val
+Contact Dermatitis (CD),P_079,CD (275),16.0,Female,Arm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (275).jpg,val
+Contact Dermatitis (CD),P_079,CD (276),16.0,Female,Arm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (276).jpg,val
+Contact Dermatitis (CD),P_079,CD (277),16.0,Female,Elbow,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (277).jpg,val
+Contact Dermatitis (CD),P_079,CD (278),16.0,Female,Elbow,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (278).jpg,val
+Contact Dermatitis (CD),P_080,CD (279),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (279).jpg,train
+Contact Dermatitis (CD),P_080,CD (280),60.0,Male,Chest,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (280).jpg,train
+Contact Dermatitis (CD),P_080,CD (281),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (281).jpg,train
+Contact Dermatitis (CD),P_080,CD (282),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (282).jpg,train
+Contact Dermatitis (CD),P_080,CD (283),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (283).jpg,train
+Contact Dermatitis (CD),P_080,CD (284),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (284).jpg,train
+Contact Dermatitis (CD),P_080,CD (285),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (285).jpg,train
+Contact Dermatitis (CD),P_080,CD (286),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (286).jpg,train
+Contact Dermatitis (CD),P_080,CD (287),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (287).jpg,train
+Contact Dermatitis (CD),P_080,CD (288),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (288).jpg,train
+Contact Dermatitis (CD),P_080,CD (289),60.0,Male,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (289).jpg,train
+Contact Dermatitis (CD),P_080,CD (290),60.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (290).jpg,train
+Contact Dermatitis (CD),P_080,CD (291),60.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (291).jpg,train
+Contact Dermatitis (CD),P_080,CD (292),60.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (292).jpg,train
+Contact Dermatitis (CD),P_080,CD (293),60.0,Male,Face,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (293).jpg,train
+Contact Dermatitis (CD),P_081,CD (294),20.0,Male,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (294).jpg,train
+Contact Dermatitis (CD),P_081,CD (295),20.0,Male,Back,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (295).jpg,train
+Contact Dermatitis (CD),P_082,CD (296),10.0,Male,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (296).jpg,train
+Contact Dermatitis (CD),P_083,CD (297),28.0,Male,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (297).jpg,train
+Contact Dermatitis (CD),P_083,CD (298),28.0,Male,Arm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (298).jpg,train
+Contact Dermatitis (CD),P_084,CD (299),23.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (299).jpg,train
+Contact Dermatitis (CD),P_084,CD (300),23.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (300).jpg,train
+Contact Dermatitis (CD),P_085,CD (301),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (301).jpg,train
+Contact Dermatitis (CD),P_085,CD (302),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (302).jpg,train
+Contact Dermatitis (CD),P_085,CD (303),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (303).jpg,train
+Contact Dermatitis (CD),P_085,CD (304),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (304).jpg,train
+Contact Dermatitis (CD),P_085,CD (305),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (305).jpg,train
+Contact Dermatitis (CD),P_085,CD (306),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (306).jpg,train
+Contact Dermatitis (CD),P_085,CD (307),14.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (307).jpg,train
+Contact Dermatitis (CD),P_086,CD (308),16.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (308).jpg,train
+Contact Dermatitis (CD),P_086,CD (309),16.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (309).jpg,train
+Contact Dermatitis (CD),P_087,CD (310),45.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (310).jpg,train
+Contact Dermatitis (CD),P_087,CD (311),45.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (311).jpg,train
+Contact Dermatitis (CD),P_087,CD (312),45.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (312).jpg,train
+Contact Dermatitis (CD),P_088,CD (313),55.0,Female,Chest,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (313).jpg,train
+Contact Dermatitis (CD),P_088,CD (314),55.0,Female,Chest,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (314).jpg,train
+Contact Dermatitis (CD),P_089,CD (315),12.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (315).jpg,train
+Contact Dermatitis (CD),P_089,CD (316),12.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (316).jpg,train
+Contact Dermatitis (CD),P_089,CD (317),12.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (317).jpg,train
+Contact Dermatitis (CD),P_089,CD (318),12.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (318).jpg,train
+Contact Dermatitis (CD),P_089,CD (319),12.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (319).jpg,train
+Contact Dermatitis (CD),P_090,CD (320),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (320).jpg,train
+Contact Dermatitis (CD),P_090,CD (321),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (321).jpg,train
+Contact Dermatitis (CD),P_090,CD (322),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (322).jpg,train
+Contact Dermatitis (CD),P_090,CD (323),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (323).jpg,train
+Contact Dermatitis (CD),P_090,CD (324),12.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (324).jpg,train
+Contact Dermatitis (CD),P_091,CD (325),6.0,Male,Toe,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (325).jpg,test
+Contact Dermatitis (CD),P_092,CD (326),38.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (326).jpg,train
+Contact Dermatitis (CD),P_092,CD (327),38.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (327).jpg,train
+Contact Dermatitis (CD),P_092,CD (328),38.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (328).jpg,train
+Contact Dermatitis (CD),P_092,CD (329),38.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (329).jpg,train
+Contact Dermatitis (CD),P_092,CD (330),38.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (330).jpg,train
+Contact Dermatitis (CD),P_093,CD (331),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (331).jpg,train
+Contact Dermatitis (CD),P_093,CD (332),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (332).jpg,train
+Contact Dermatitis (CD),P_094,CD (333),24.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (333).jpg,train
+Contact Dermatitis (CD),P_095,CD (334),30.0,Female,Arm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (334).jpg,test
+Contact Dermatitis (CD),P_095,CD (335),30.0,Female,Arm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (335).jpg,test
+Contact Dermatitis (CD),P_095,CD (336),30.0,Female,Arm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (336).jpg,test
+Contact Dermatitis (CD),P_096,CD (337),2.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (337).jpg,train
+Contact Dermatitis (CD),P_096,CD (338),2.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (338).jpg,train
+Contact Dermatitis (CD),P_096,CD (339),2.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (339).jpg,train
+Contact Dermatitis (CD),P_097,CD (340),14.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (340).jpg,train
+Contact Dermatitis (CD),P_097,CD (341),14.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (341).jpg,train
+Contact Dermatitis (CD),P_097,CD (342),14.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (342).jpg,train
+Contact Dermatitis (CD),P_098,CD (343),50.0,Female,Chest,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (343).jpg,train
+Contact Dermatitis (CD),P_098,CD (344),50.0,Female,Chest,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (344).jpg,train
+Contact Dermatitis (CD),P_099,CD (345),2.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (345).jpg,val
+Contact Dermatitis (CD),P_099,CD (346),2.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (346).jpg,val
+Contact Dermatitis (CD),P_099,CD (347),2.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (347).jpg,val
+Contact Dermatitis (CD),P_099,CD (348),2.0,Male,Leg,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (348).jpg,val
+Contact Dermatitis (CD),P_100,CD (349),10.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (349).jpg,test
+Contact Dermatitis (CD),P_100,CD (350),10.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (350).jpg,test
+Contact Dermatitis (CD),P_100,CD (351),10.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (351).jpg,test
+Contact Dermatitis (CD),P_100,CD (352),10.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (352).jpg,test
+Contact Dermatitis (CD),P_100,CD (353),10.0,Female,Leg,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (353).jpg,test
+Contact Dermatitis (CD),P_101,CD (354),55.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (354).jpg,train
+Contact Dermatitis (CD),P_101,CD (355),55.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (355).jpg,train
+Contact Dermatitis (CD),P_101,CD (356),55.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (356).jpg,train
+Contact Dermatitis (CD),P_101,CD (357),55.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (357).jpg,train
+Contact Dermatitis (CD),P_102,CD (358),35.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (358).jpg,train
+Contact Dermatitis (CD),P_102,CD (359),35.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (359).jpg,train
+Contact Dermatitis (CD),P_102,CD (360),35.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (360).jpg,train
+Contact Dermatitis (CD),P_102,CD (361),35.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (361).jpg,train
+Contact Dermatitis (CD),P_103,CD (362),7.0,Female,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (362).jpg,val
+Contact Dermatitis (CD),P_104,CD (363),6.0,Female,Palm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (363).jpg,val
+Contact Dermatitis (CD),P_104,CD (364),6.0,Female,Palm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (364).jpg,val
+Contact Dermatitis (CD),P_104,CD (365),6.0,Female,Palm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (365).jpg,val
+Contact Dermatitis (CD),P_104,CD (366),6.0,Female,Palm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (366).jpg,val
+Contact Dermatitis (CD),P_105,CD (367),6.0,Female,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (367).jpg,train
+Contact Dermatitis (CD),P_106,CD (368),7.0,Male,Forearm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (368).jpg,test
+Contact Dermatitis (CD),P_106,CD (369),7.0,Male,Forearm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (369).jpg,test
+Contact Dermatitis (CD),P_106,CD (370),7.0,Male,Forearm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (370).jpg,test
+Contact Dermatitis (CD),P_106,CD (371),7.0,Male,Forearm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (371).jpg,test
+Contact Dermatitis (CD),P_106,CD (372),7.0,Male,Forearm,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (372).jpg,test
+Contact Dermatitis (CD),P_107,CD (373),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (373).jpg,train
+Contact Dermatitis (CD),P_107,CD (374),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (374).jpg,train
+Contact Dermatitis (CD),P_107,CD (375),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (375).jpg,train
+Contact Dermatitis (CD),P_107,CD (376),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (376).jpg,train
+Contact Dermatitis (CD),P_107,CD (377),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (377).jpg,train
+Contact Dermatitis (CD),P_107,CD (378),50.0,Male,Hand,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (378).jpg,train
+Contact Dermatitis (CD),P_108,CD (379),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (379).jpg,train
+Contact Dermatitis (CD),P_108,CD (380),35.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (380).jpg,train
+Contact Dermatitis (CD),P_109,CD (381),20.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (381).jpg,train
+Contact Dermatitis (CD),P_110,CD (382),65.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (382).jpg,train
+Contact Dermatitis (CD),P_110,CD (383),65.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (383).jpg,train
+Contact Dermatitis (CD),P_110,CD (384),65.0,Male,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (384).jpg,train
+Contact Dermatitis (CD),P_111,CD (385),25.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (385).jpg,train
+Contact Dermatitis (CD),P_111,CD (386),25.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (386).jpg,train
+Contact Dermatitis (CD),P_111,CD (387),25.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (387).jpg,train
+Contact Dermatitis (CD),P_111,CD (388),25.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (388).jpg,train
+Contact Dermatitis (CD),P_111,CD (389),25.0,Female,Finger,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (389).jpg,train
+Contact Dermatitis (CD),P_112,CD (390),27.0,Female,Forearm,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (390).jpg,train
+Contact Dermatitis (CD),P_113,CD (391),4.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (391).jpg,train
+Contact Dermatitis (CD),P_113,CD (392),4.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (392).jpg,train
+Contact Dermatitis (CD),P_114,CD (393),37.0,Male,Toe,Contact Dermatitis,dataset_used/test/Contact Dermatitis/CD (393).jpg,test
+Contact Dermatitis (CD),P_115,CD (394),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (394).jpg,val
+Contact Dermatitis (CD),P_115,CD (395),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (395).jpg,val
+Contact Dermatitis (CD),P_115,CD (396),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (396).jpg,val
+Contact Dermatitis (CD),P_115,CD (397),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (397).jpg,val
+Contact Dermatitis (CD),P_115,CD (398),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (398).jpg,val
+Contact Dermatitis (CD),P_115,CD (399),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (399).jpg,val
+Contact Dermatitis (CD),P_115,CD (400),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (400).jpg,val
+Contact Dermatitis (CD),P_115,CD (401),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (401).jpg,val
+Contact Dermatitis (CD),P_115,CD (402),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (402).jpg,val
+Contact Dermatitis (CD),P_115,CD (403),54.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (403).jpg,val
+Contact Dermatitis (CD),P_116,CD (404),10.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (404).jpg,train
+Contact Dermatitis (CD),P_116,CD (405),10.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (405).jpg,train
+Contact Dermatitis (CD),P_116,CD (406),10.0,Female,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (406).jpg,train
+Contact Dermatitis (CD),P_117,CD (407),64.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (407).jpg,train
+Contact Dermatitis (CD),P_117,CD (408),64.0,Female,Belly,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (408).jpg,train
+Contact Dermatitis (CD),P_118,CD (409),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (409).jpg,train
+Contact Dermatitis (CD),P_118,CD (410),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (410).jpg,train
+Contact Dermatitis (CD),P_118,CD (411),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (411).jpg,train
+Contact Dermatitis (CD),P_118,CD (412),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (412).jpg,train
+Contact Dermatitis (CD),P_118,CD (413),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (413).jpg,train
+Contact Dermatitis (CD),P_118,CD (414),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (414).jpg,train
+Contact Dermatitis (CD),P_118,CD (415),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (415).jpg,train
+Contact Dermatitis (CD),P_118,CD (416),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (416).jpg,train
+Contact Dermatitis (CD),P_118,CD (417),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (417).jpg,train
+Contact Dermatitis (CD),P_118,CD (418),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (418).jpg,train
+Contact Dermatitis (CD),P_118,CD (419),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (419).jpg,train
+Contact Dermatitis (CD),P_118,CD (420),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (420).jpg,train
+Contact Dermatitis (CD),P_118,CD (421),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (421).jpg,train
+Contact Dermatitis (CD),P_118,CD (422),15.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (422).jpg,train
+Contact Dermatitis (CD),P_119,CD (423),3.0,Female,Ear,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (423).jpg,val
+Contact Dermatitis (CD),P_119,CD (424),3.0,Female,Ear,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (424).jpg,val
+Contact Dermatitis (CD),P_119,CD (425),3.0,Female,Ear,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (425).jpg,val
+Contact Dermatitis (CD),P_120,CD (426),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (426).jpg,val
+Contact Dermatitis (CD),P_120,CD (427),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (427).jpg,val
+Contact Dermatitis (CD),P_120,CD (428),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (428).jpg,val
+Contact Dermatitis (CD),P_120,CD (429),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (429).jpg,val
+Contact Dermatitis (CD),P_120,CD (430),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (430).jpg,val
+Contact Dermatitis (CD),P_120,CD (431),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (431).jpg,val
+Contact Dermatitis (CD),P_120,CD (432),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (432).jpg,val
+Contact Dermatitis (CD),P_120,CD (433),27.0,Male,Back,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (433).jpg,val
+Contact Dermatitis (CD),P_121,CD (434),27.0,Female,Shin,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (434).jpg,train
+Contact Dermatitis (CD),P_121,CD (435),27.0,Female,Shin,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (435).jpg,train
+Contact Dermatitis (CD),P_121,CD (436),27.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (436).jpg,train
+Contact Dermatitis (CD),P_121,CD (437),27.0,Female,Leg,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (437).jpg,train
+Contact Dermatitis (CD),P_122,CD (438),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (438).jpg,val
+Contact Dermatitis (CD),P_122,CD (439),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (439).jpg,val
+Contact Dermatitis (CD),P_122,CD (440),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (440).jpg,val
+Contact Dermatitis (CD),P_122,CD (441),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (441).jpg,val
+Contact Dermatitis (CD),P_122,CD (442),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (442).jpg,val
+Contact Dermatitis (CD),P_122,CD (443),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (443).jpg,val
+Contact Dermatitis (CD),P_122,CD (444),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (444).jpg,val
+Contact Dermatitis (CD),P_122,CD (445),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (445).jpg,val
+Contact Dermatitis (CD),P_122,CD (446),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (446).jpg,val
+Contact Dermatitis (CD),P_122,CD (447),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (447).jpg,val
+Contact Dermatitis (CD),P_122,CD (448),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (448).jpg,val
+Contact Dermatitis (CD),P_122,CD (449),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (449).jpg,val
+Contact Dermatitis (CD),P_122,CD (450),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (450).jpg,val
+Contact Dermatitis (CD),P_122,CD (451),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (451).jpg,val
+Contact Dermatitis (CD),P_122,CD (452),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (452).jpg,val
+Contact Dermatitis (CD),P_122,CD (453),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (453).jpg,val
+Contact Dermatitis (CD),P_122,CD (454),43.0,Male,Forearm,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (454).jpg,val
+Contact Dermatitis (CD),P_123,CD (455),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (455).jpg,val
+Contact Dermatitis (CD),P_123,CD (456),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (456).jpg,val
+Contact Dermatitis (CD),P_123,CD (457),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (457).jpg,val
+Contact Dermatitis (CD),P_123,CD (458),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (458).jpg,val
+Contact Dermatitis (CD),P_123,CD (459),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (459).jpg,val
+Contact Dermatitis (CD),P_123,CD (460),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (460).jpg,val
+Contact Dermatitis (CD),P_123,CD (461),52.0,Male,Finger,Contact Dermatitis,dataset_used/val/Contact Dermatitis/CD (461).jpg,val
+Contact Dermatitis (CD),P_124,CD (462),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (462).jpg,train
+Contact Dermatitis (CD),P_124,CD (463),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (463).jpg,train
+Contact Dermatitis (CD),P_124,CD (464),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (464).jpg,train
+Contact Dermatitis (CD),P_124,CD (465),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (465).jpg,train
+Contact Dermatitis (CD),P_124,CD (466),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (466).jpg,train
+Contact Dermatitis (CD),P_124,CD (467),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (467).jpg,train
+Contact Dermatitis (CD),P_124,CD (468),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (468).jpg,train
+Contact Dermatitis (CD),P_124,CD (469),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (469).jpg,train
+Contact Dermatitis (CD),P_124,CD (470),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (470).jpg,train
+Contact Dermatitis (CD),P_124,CD (471),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (471).jpg,train
+Contact Dermatitis (CD),P_124,CD (472),53.0,Male,Foot,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (472).jpg,train
+Contact Dermatitis (CD),P_125,CD (473),40.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (473).jpg,train
+Contact Dermatitis (CD),P_125,CD (474),40.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (474).jpg,train
+Contact Dermatitis (CD),P_125,CD (475),40.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (475).jpg,train
+Contact Dermatitis (CD),P_125,CD (476),40.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (476).jpg,train
+Contact Dermatitis (CD),P_125,CD (477),40.0,Female,Toe,Contact Dermatitis,dataset_used/train/Contact Dermatitis/CD (477).jpg,train
+Eczema (EC),P_126,EC (1),11.0,Female,Foot,Eczema,dataset_used/val/Eczema/EC (1).jpg,val
+Eczema (EC),P_126,EC (2),11.0,Female,Foot,Eczema,dataset_used/val/Eczema/EC (2).jpg,val
+Eczema (EC),P_126,EC (3),11.0,Female,Foot,Eczema,dataset_used/val/Eczema/EC (3).jpg,val
+Eczema (EC),P_127,EC (4),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (4).jpg,train
+Eczema (EC),P_127,EC (5),35.0,Female,Elbow,Eczema,dataset_used/train/Eczema/EC (5).jpg,train
+Eczema (EC),P_128,EC (6),60.0,Female,Hand,Eczema,dataset_used/val/Eczema/EC (6).jpg,val
+Eczema (EC),P_129,EC (7),6.0,Male,Arm & Forearm,Eczema,dataset_used/test/Eczema/EC (7).jpg,test
+Eczema (EC),P_130,EC (8),70.0,Male,Leg,Eczema,dataset_used/val/Eczema/EC (8).jpg,val
+Eczema (EC),P_130,EC (9),70.0,Male,Leg,Eczema,dataset_used/val/Eczema/EC (9).jpg,val
+Eczema (EC),P_130,EC (10),70.0,Male,Hand,Eczema,dataset_used/val/Eczema/EC (10).jpg,val
+Eczema (EC),P_131,EC (11),27.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (11).jpg,train
+Eczema (EC),P_131,EC (12),27.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (12).jpg,train
+Eczema (EC),P_132,EC (13),63.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (13).jpg,train
+Eczema (EC),P_132,EC (14),63.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (14).jpg,train
+Eczema (EC),P_132,EC (15),63.0,Male,Hand,Eczema,dataset_used/train/Eczema/EC (15).jpg,train
+Eczema (EC),P_132,EC (16),63.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (16).jpg,train
+Eczema (EC),P_133,EC (17),3.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (17).jpg,train
+Eczema (EC),P_133,EC (18),3.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (18).jpg,train
+Eczema (EC),P_134,EC (19),40.0,Female,Arm,Eczema,dataset_used/val/Eczema/EC (19).jpg,val
+Eczema (EC),P_134,EC (20),40.0,Female,Arm,Eczema,dataset_used/val/Eczema/EC (20).jpg,val
+Eczema (EC),P_135,EC (21),65.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (21).jpg,train
+Eczema (EC),P_135,EC (22),65.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (22).jpg,train
+Eczema (EC),P_135,EC (23),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (23).jpg,train
+Eczema (EC),P_135,EC (24),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (24).jpg,train
+Eczema (EC),P_135,EC (25),65.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (25).jpg,train
+Eczema (EC),P_135,EC (26),65.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (26).jpg,train
+Eczema (EC),P_135,EC (27),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (27).jpg,train
+Eczema (EC),P_135,EC (28),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (28).jpg,train
+Eczema (EC),P_136,EC (29),76.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (29).jpg,train
+Eczema (EC),P_136,EC (30),76.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (30).jpg,train
+Eczema (EC),P_137,EC (31),20.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (31).jpg,train
+Eczema (EC),P_137,EC (32),20.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (32).jpg,train
+Eczema (EC),P_137,EC (33),20.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (33).jpg,train
+Eczema (EC),P_138,EC (34),75.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (34).jpg,train
+Eczema (EC),P_138,EC (35),75.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (35).jpg,train
+Eczema (EC),P_138,EC (36),75.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (36).jpg,train
+Eczema (EC),P_139,EC (37),50.0,Male,Leg,Eczema,dataset_used/val/Eczema/EC (37).jpg,val
+Eczema (EC),P_139,EC (38),50.0,Male,Leg,Eczema,dataset_used/val/Eczema/EC (38).jpg,val
+Eczema (EC),P_140,EC (39),12.0,Female,Leg,Eczema,dataset_used/val/Eczema/EC (39).jpg,val
+Eczema (EC),P_141,EC (40),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (40).jpg,train
+Eczema (EC),P_141,EC (41),65.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (41).jpg,train
+Eczema (EC),P_142,EC (42),35.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (42).jpg,train
+Eczema (EC),P_143,EC (43),40.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (43).jpg,train
+Eczema (EC),P_143,EC (44),40.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (44).jpg,train
+Eczema (EC),P_143,EC (45),40.0,Female,Palm,Eczema,dataset_used/train/Eczema/EC (45).jpg,train
+Eczema (EC),P_144,EC (46),60.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (46).jpg,train
+Eczema (EC),P_144,EC (47),60.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (47).jpg,train
+Eczema (EC),P_145,EC (48),9.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (48).jpg,train
+Eczema (EC),P_145,EC (49),9.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (49).jpg,train
+Eczema (EC),P_146,EC (50),40.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (50).jpg,train
+Eczema (EC),P_146,EC (51),40.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (51).jpg,train
+Eczema (EC),P_147,EC (52),18.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (52).jpg,train
+Eczema (EC),P_148,EC (53),9.0,Male,Hand,Eczema,dataset_used/test/Eczema/EC (53).jpg,test
+Eczema (EC),P_148,EC (54),9.0,Male,Hand,Eczema,dataset_used/test/Eczema/EC (54).jpg,test
+Eczema (EC),P_148,EC (55),9.0,Male,Hand,Eczema,dataset_used/test/Eczema/EC (55).jpg,test
+Eczema (EC),P_149,EC (56),16.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (56).jpg,train
+Eczema (EC),P_150,EC (57),30.0,Male,Hand,Eczema,dataset_used/train/Eczema/EC (57).jpg,train
+Eczema (EC),P_150,EC (58),30.0,Male,Hand,Eczema,dataset_used/train/Eczema/EC (58).jpg,train
+Eczema (EC),P_151,EC (59),19.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (59).jpg,train
+Eczema (EC),P_151,EC (60),19.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (60).jpg,train
+Eczema (EC),P_151,EC (61),19.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (61).jpg,train
+Eczema (EC),P_152,EC (62),25.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (62).jpg,test
+Eczema (EC),P_152,EC (63),25.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (63).jpg,test
+Eczema (EC),P_153,EC (64),6.0,Male,Face,Eczema,dataset_used/train/Eczema/EC (64).jpg,train
+Eczema (EC),P_154,EC (65),6.0,Female,Hand,Eczema,dataset_used/train/Eczema/EC (65).jpg,train
+Eczema (EC),P_154,EC (66),6.0,Female,Hand,Eczema,dataset_used/train/Eczema/EC (66).jpg,train
+Eczema (EC),P_154,EC (67),6.0,Female,Hand,Eczema,dataset_used/train/Eczema/EC (67).jpg,train
+Eczema (EC),P_155,EC (68),40.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (68).jpg,train
+Eczema (EC),P_156,EC (69),20.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (69).jpg,train
+Eczema (EC),P_157,EC (70),30.0,Female,Hand,Eczema,dataset_used/train/Eczema/EC (70).jpg,train
+Eczema (EC),P_157,EC (71),30.0,Female,Hand,Eczema,dataset_used/train/Eczema/EC (71).jpg,train
+Eczema (EC),P_158,EC (72),35.0,Female,Lip,Eczema,dataset_used/train/Eczema/EC (72).jpg,train
+Eczema (EC),P_158,EC (73),35.0,Female,Lip,Eczema,dataset_used/train/Eczema/EC (73).jpg,train
+Eczema (EC),P_158,EC (74),35.0,Female,Lip,Eczema,dataset_used/train/Eczema/EC (74).jpg,train
+Eczema (EC),P_159,EC (75),45.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (75).jpg,train
+Eczema (EC),P_159,EC (76),45.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (76).jpg,train
+Eczema (EC),P_160,EC (77),50.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (77).jpg,test
+Eczema (EC),P_160,EC (78),50.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (78).jpg,test
+Eczema (EC),P_161,EC (79),0.7,Female,Leg,Eczema,dataset_used/train/Eczema/EC (79).jpg,train
+Eczema (EC),P_161,EC (80),0.7,Female,Leg,Eczema,dataset_used/train/Eczema/EC (80).jpg,train
+Eczema (EC),P_162,EC (81),36.0,Female,Forearm,Eczema,dataset_used/test/Eczema/EC (81).jpg,test
+Eczema (EC),P_162,EC (82),36.0,Female,Forearm,Eczema,dataset_used/test/Eczema/EC (82).jpg,test
+Eczema (EC),P_162,EC (83),36.0,Female,Forearm,Eczema,dataset_used/test/Eczema/EC (83).jpg,test
+Eczema (EC),P_163,EC (84),2.0,Male,Lip Side & Chin,Eczema,dataset_used/train/Eczema/EC (84).jpg,train
+Eczema (EC),P_163,EC (85),6.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (85).jpg,train
+Eczema (EC),P_164,EC (86),6.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (86).jpg,train
+Eczema (EC),P_164,EC (87),6.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (87).jpg,train
+Eczema (EC),P_165,EC (88),30.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (88).jpg,train
+Eczema (EC),P_165,EC (89),30.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (89).jpg,train
+Eczema (EC),P_165,EC (90),30.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (90).jpg,train
+Eczema (EC),P_166,EC (91),40.0,Male,Foot & Leg,Eczema,dataset_used/train/Eczema/EC (91).jpg,train
+Eczema (EC),P_166,EC (92),40.0,Male,Foot & Leg,Eczema,dataset_used/train/Eczema/EC (92).jpg,train
+Eczema (EC),P_166,EC (93),40.0,Male,Foot & Leg,Eczema,dataset_used/train/Eczema/EC (93).jpg,train
+Eczema (EC),P_166,EC (94),40.0,Male,Foot & Leg,Eczema,dataset_used/train/Eczema/EC (94).jpg,train
+Eczema (EC),P_166,EC (95),40.0,Male,Arm,Eczema,dataset_used/train/Eczema/EC (95).jpg,train
+Eczema (EC),P_166,EC (96),40.0,Male,Arm,Eczema,dataset_used/train/Eczema/EC (96).jpg,train
+Eczema (EC),P_167,EC (97),21.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (97).jpg,test
+Eczema (EC),P_167,EC (98),21.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (98).jpg,test
+Eczema (EC),P_167,EC (99),21.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (99).jpg,test
+Eczema (EC),P_168,EC (100),23.0,Female,Foot & Leg,Eczema,dataset_used/val/Eczema/EC (100).jpg,val
+Eczema (EC),P_168,EC (101),23.0,Female,Foot & Leg,Eczema,dataset_used/val/Eczema/EC (101).jpg,val
+Eczema (EC),P_168,EC (102),23.0,Female,Foot & Leg,Eczema,dataset_used/val/Eczema/EC (102).jpg,val
+Eczema (EC),P_168,EC (103),23.0,Female,Foot & Leg,Eczema,dataset_used/val/Eczema/EC (103).jpg,val
+Eczema (EC),P_169,EC (104),20.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (104).jpg,test
+Eczema (EC),P_169,EC (105),20.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (105).jpg,test
+Eczema (EC),P_170,EC (106),16.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (106).jpg,train
+Eczema (EC),P_170,EC (107),16.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (107).jpg,train
+Eczema (EC),P_170,EC (108),16.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (108).jpg,train
+Eczema (EC),P_171,EC (109),13.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (109).jpg,train
+Eczema (EC),P_171,EC (110),13.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (110).jpg,train
+Eczema (EC),P_171,EC (111),13.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (111).jpg,train
+Eczema (EC),P_171,EC (112),13.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (112).jpg,train
+Eczema (EC),P_171,EC (113),13.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (113).jpg,train
+Eczema (EC),P_172,EC (114),27.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (114).jpg,test
+Eczema (EC),P_172,EC (115),27.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (115).jpg,test
+Eczema (EC),P_173,EC (116),10.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (116).jpg,test
+Eczema (EC),P_173,EC (117),10.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (117).jpg,test
+Eczema (EC),P_173,EC (118),10.0,Female,Leg,Eczema,dataset_used/test/Eczema/EC (118).jpg,test
+Eczema (EC),P_174,EC (119),3.0,Female,Foot &Toe,Eczema,dataset_used/train/Eczema/EC (119).jpg,train
+Eczema (EC),P_175,EC (120),23.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (120).jpg,train
+Eczema (EC),P_175,EC (121),23.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (121).jpg,train
+Eczema (EC),P_175,EC (122),23.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (122).jpg,train
+Eczema (EC),P_176,EC (123),12.0,Male,Foot,Eczema,dataset_used/test/Eczema/EC (123).jpg,test
+Eczema (EC),P_176,EC (124),12.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (124).jpg,test
+Eczema (EC),P_177,EC (125),21.0,Female,Face,Eczema,dataset_used/val/Eczema/EC (125).jpg,val
+Eczema (EC),P_177,EC (126),21.0,Female,Face,Eczema,dataset_used/val/Eczema/EC (126).jpg,val
+Eczema (EC),P_178,EC (127),32.0,Male,Arm,Eczema,dataset_used/train/Eczema/EC (127).jpg,train
+Eczema (EC),P_178,EC (128),32.0,Male,Arm,Eczema,dataset_used/train/Eczema/EC (128).jpg,train
+Eczema (EC),P_178,EC (129),32.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (129).jpg,train
+Eczema (EC),P_178,EC (130),32.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (130).jpg,train
+Eczema (EC),P_178,EC (131),32.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (131).jpg,train
+Eczema (EC),P_178,EC (132),60.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (132).jpg,train
+Eczema (EC),P_178,EC (133),60.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (133).jpg,train
+Eczema (EC),P_179,EC (134),24.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (134).jpg,train
+Eczema (EC),P_180,EC (135),60.0,Male,Face,Eczema,dataset_used/train/Eczema/EC (135).jpg,train
+Eczema (EC),P_180,EC (136),60.0,Male,Face,Eczema,dataset_used/train/Eczema/EC (136).jpg,train
+Eczema (EC),P_180,EC (137),60.0,Male,Face,Eczema,dataset_used/train/Eczema/EC (137).jpg,train
+Eczema (EC),P_181,EC (138),55.0,Male,Back,Eczema,dataset_used/train/Eczema/EC (138).jpg,train
+Eczema (EC),P_181,EC (139),55.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (139).jpg,train
+Eczema (EC),P_181,EC (140),55.0,Male,Arm,Eczema,dataset_used/train/Eczema/EC (140).jpg,train
+Eczema (EC),P_182,EC (141),45.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (141).jpg,train
+Eczema (EC),P_182,EC (142),45.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (142).jpg,train
+Eczema (EC),P_183,EC (143),30.0,Male,Toe,Eczema,dataset_used/train/Eczema/EC (143).jpg,train
+Eczema (EC),P_183,EC (144),30.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (144).jpg,train
+Eczema (EC),P_183,EC (145),30.0,Male,Toe,Eczema,dataset_used/train/Eczema/EC (145).jpg,train
+Eczema (EC),P_183,EC (146),30.0,Male,Knee,Eczema,dataset_used/train/Eczema/EC (146).jpg,train
+Eczema (EC),P_183,EC (147),30.0,Male,Knee,Eczema,dataset_used/train/Eczema/EC (147).jpg,train
+Eczema (EC),P_184,EC (148),40.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (148).jpg,train
+Eczema (EC),P_184,EC (149),40.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (149).jpg,train
+Eczema (EC),P_185,EC (150),65.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (150).jpg,train
+Eczema (EC),P_185,EC (151),65.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (151).jpg,train
+Eczema (EC),P_186,EC (152),14.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (152).jpg,train
+Eczema (EC),P_187,EC (153),12.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (153).jpg,test
+Eczema (EC),P_188,EC (154),45.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (154).jpg,test
+Eczema (EC),P_188,EC (155),45.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (155).jpg,test
+Eczema (EC),P_189,EC (156),40.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (156).jpg,train
+Eczema (EC),P_189,EC (157),40.0,Female,Leg,Eczema,dataset_used/train/Eczema/EC (157).jpg,train
+Eczema (EC),P_190,EC (158),37.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (158).jpg,test
+Eczema (EC),P_190,EC (159),37.0,Male,Leg,Eczema,dataset_used/test/Eczema/EC (159).jpg,test
+Eczema (EC),P_191,EC (160),67.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (160).jpg,train
+Eczema (EC),P_191,EC (161),67.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (161).jpg,train
+Eczema (EC),P_191,EC (162),67.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (162).jpg,train
+Eczema (EC),P_192,EC (163),63.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (163).jpg,train
+Eczema (EC),P_192,EC (164),63.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (164).jpg,train
+Eczema (EC),P_192,EC (165),63.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (165).jpg,train
+Eczema (EC),P_193,EC (166),18.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (166).jpg,train
+Eczema (EC),P_193,EC (167),18.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (167).jpg,train
+Eczema (EC),P_193,EC (168),18.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (168).jpg,train
+Eczema (EC),P_194,EC (169),48.0,Male,Knee,Eczema,dataset_used/train/Eczema/EC (169).jpg,train
+Eczema (EC),P_194,EC (170),48.0,Male,Knee,Eczema,dataset_used/train/Eczema/EC (170).jpg,train
+Eczema (EC),P_195,EC (171),17.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (171).jpg,train
+Eczema (EC),P_195,EC (172),17.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (172).jpg,train
+Eczema (EC),P_195,EC (173),17.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (173).jpg,train
+Eczema (EC),P_196,EC (174),38.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (174).jpg,train
+Eczema (EC),P_197,EC (175),40.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (175).jpg,train
+Eczema (EC),P_197,EC (176),40.0,Male,Chest,Eczema,dataset_used/train/Eczema/EC (176).jpg,train
+Eczema (EC),P_197,EC (177),40.0,Male,Chest,Eczema,dataset_used/train/Eczema/EC (177).jpg,train
+Eczema (EC),P_198,EC (178),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (178).jpg,train
+Eczema (EC),P_198,EC (179),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (179).jpg,train
+Eczema (EC),P_198,EC (180),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (180).jpg,train
+Eczema (EC),P_198,EC (181),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (181).jpg,train
+Eczema (EC),P_198,EC (182),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (182).jpg,train
+Eczema (EC),P_198,EC (183),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (183).jpg,train
+Eczema (EC),P_198,EC (184),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (184).jpg,train
+Eczema (EC),P_198,EC (185),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (185).jpg,train
+Eczema (EC),P_198,EC (186),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (186).jpg,train
+Eczema (EC),P_198,EC (187),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (187).jpg,train
+Eczema (EC),P_198,EC (188),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (188).jpg,train
+Eczema (EC),P_198,EC (189),35.0,Female,Heel,Eczema,dataset_used/train/Eczema/EC (189).jpg,train
+Eczema (EC),P_198,EC (190),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (190).jpg,train
+Eczema (EC),P_198,EC (191),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (191).jpg,train
+Eczema (EC),P_199,EC (192),17.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (192).jpg,train
+Eczema (EC),P_199,EC (193),17.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (193).jpg,train
+Eczema (EC),P_199,EC (194),17.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (194).jpg,train
+Eczema (EC),P_199,EC (195),17.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (195).jpg,train
+Eczema (EC),P_200,EC (196),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (196).jpg,train
+Eczema (EC),P_200,EC (197),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (197).jpg,train
+Eczema (EC),P_200,EC (198),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (198).jpg,train
+Eczema (EC),P_200,EC (199),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (199).jpg,train
+Eczema (EC),P_200,EC (200),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (200).jpg,train
+Eczema (EC),P_200,EC (201),75.0,Female,Shin,Eczema,dataset_used/train/Eczema/EC (201).jpg,train
+Eczema (EC),P_201,EC (202),9.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (202).jpg,train
+Eczema (EC),P_202,EC (203),40.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (203).jpg,test
+Eczema (EC),P_202,EC (204),40.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (204).jpg,test
+Eczema (EC),P_202,EC (205),40.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (205).jpg,test
+Eczema (EC),P_202,EC (206),40.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (206).jpg,test
+Eczema (EC),P_203,EC (207),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (207).jpg,test
+Eczema (EC),P_203,EC (208),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (208).jpg,test
+Eczema (EC),P_203,EC (209),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (209).jpg,test
+Eczema (EC),P_203,EC (210),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (210).jpg,test
+Eczema (EC),P_203,EC (211),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (211).jpg,test
+Eczema (EC),P_203,EC (212),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (212).jpg,test
+Eczema (EC),P_203,EC (213),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (213).jpg,test
+Eczema (EC),P_203,EC (214),17.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (214).jpg,test
+Eczema (EC),P_204,EC (215),40.0,Female,Forearm,Eczema,dataset_used/val/Eczema/EC (215).jpg,val
+Eczema (EC),P_204,EC (216),40.0,Female,Forearm,Eczema,dataset_used/val/Eczema/EC (216).jpg,val
+Eczema (EC),P_204,EC (217),40.0,Female,Forearm,Eczema,dataset_used/val/Eczema/EC (217).jpg,val
+Eczema (EC),P_204,EC (218),40.0,Female,Forearm,Eczema,dataset_used/val/Eczema/EC (218).jpg,val
+Eczema (EC),P_205,EC (219),33.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (219).jpg,train
+Eczema (EC),P_206,EC (220),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (220).jpg,train
+Eczema (EC),P_206,EC (221),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (221).jpg,train
+Eczema (EC),P_206,EC (222),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (222).jpg,train
+Eczema (EC),P_206,EC (223),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (223).jpg,train
+Eczema (EC),P_206,EC (224),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (224).jpg,train
+Eczema (EC),P_206,EC (225),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (225).jpg,train
+Eczema (EC),P_206,EC (226),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (226).jpg,train
+Eczema (EC),P_206,EC (227),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (227).jpg,train
+Eczema (EC),P_206,EC (228),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (228).jpg,train
+Eczema (EC),P_206,EC (229),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (229).jpg,train
+Eczema (EC),P_206,EC (230),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (230).jpg,train
+Eczema (EC),P_206,EC (231),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (231).jpg,train
+Eczema (EC),P_206,EC (232),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (232).jpg,train
+Eczema (EC),P_206,EC (233),52.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (233).jpg,train
+Eczema (EC),P_207,EC (234),4.0,Female,Knee,Eczema,dataset_used/train/Eczema/EC (234).jpg,train
+Eczema (EC),P_207,EC (235),4.0,Female,Knee,Eczema,dataset_used/train/Eczema/EC (235).jpg,train
+Eczema (EC),P_208,EC (236),45.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (236).jpg,train
+Eczema (EC),P_208,EC (237),45.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (237).jpg,train
+Eczema (EC),P_208,EC (238),45.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (238).jpg,train
+Eczema (EC),P_208,EC (239),45.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (239).jpg,train
+Eczema (EC),P_209,EC (240),60.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (240).jpg,train
+Eczema (EC),P_209,EC (241),60.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (241).jpg,train
+Eczema (EC),P_209,EC (242),60.0,Male,Leg,Eczema,dataset_used/train/Eczema/EC (242).jpg,train
+Eczema (EC),P_209,EC (243),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (243).jpg,train
+Eczema (EC),P_209,EC (244),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (244).jpg,train
+Eczema (EC),P_209,EC (245),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (245).jpg,train
+Eczema (EC),P_209,EC (246),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (246).jpg,train
+Eczema (EC),P_209,EC (247),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (247).jpg,train
+Eczema (EC),P_209,EC (248),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (248).jpg,train
+Eczema (EC),P_209,EC (249),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (249).jpg,train
+Eczema (EC),P_209,EC (250),60.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (250).jpg,train
+Eczema (EC),P_210,EC (251),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (251).jpg,train
+Eczema (EC),P_210,EC (252),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (252).jpg,train
+Eczema (EC),P_210,EC (253),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (253).jpg,train
+Eczema (EC),P_210,EC (254),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (254).jpg,train
+Eczema (EC),P_210,EC (255),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (255).jpg,train
+Eczema (EC),P_210,EC (256),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (256).jpg,train
+Eczema (EC),P_210,EC (257),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (257).jpg,train
+Eczema (EC),P_210,EC (258),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (258).jpg,train
+Eczema (EC),P_210,EC (259),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (259).jpg,train
+Eczema (EC),P_210,EC (260),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (260).jpg,train
+Eczema (EC),P_210,EC (261),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (261).jpg,train
+Eczema (EC),P_210,EC (262),61.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (262).jpg,train
+Eczema (EC),P_211,EC (263),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (263).jpg,val
+Eczema (EC),P_211,EC (264),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (264).jpg,val
+Eczema (EC),P_211,EC (265),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (265).jpg,val
+Eczema (EC),P_211,EC (266),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (266).jpg,val
+Eczema (EC),P_211,EC (267),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (267).jpg,val
+Eczema (EC),P_211,EC (268),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (268).jpg,val
+Eczema (EC),P_211,EC (269),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (269).jpg,val
+Eczema (EC),P_211,EC (270),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (270).jpg,val
+Eczema (EC),P_211,EC (271),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (271).jpg,val
+Eczema (EC),P_211,EC (272),24.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (272).jpg,val
+Eczema (EC),P_212,EC (273),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (273).jpg,train
+Eczema (EC),P_212,EC (274),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (274).jpg,train
+Eczema (EC),P_212,EC (275),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (275).jpg,train
+Eczema (EC),P_212,EC (276),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (276).jpg,train
+Eczema (EC),P_212,EC (277),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (277).jpg,train
+Eczema (EC),P_212,EC (278),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (278).jpg,train
+Eczema (EC),P_212,EC (279),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (279).jpg,train
+Eczema (EC),P_212,EC (280),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (280).jpg,train
+Eczema (EC),P_212,EC (281),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (281).jpg,train
+Eczema (EC),P_212,EC (282),30.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (282).jpg,train
+Eczema (EC),P_213,EC (283),0.9,Male,Belly,Eczema,dataset_used/test/Eczema/EC (283).jpg,test
+Eczema (EC),P_213,EC (284),0.9,Male,Belly,Eczema,dataset_used/test/Eczema/EC (284).jpg,test
+Eczema (EC),P_214,EC (285),35.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (285).jpg,train
+Eczema (EC),P_214,EC (286),35.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (286).jpg,train
+Eczema (EC),P_215,EC (287),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (287).jpg,val
+Eczema (EC),P_215,EC (288),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (288).jpg,val
+Eczema (EC),P_215,EC (289),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (289).jpg,val
+Eczema (EC),P_215,EC (290),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (290).jpg,val
+Eczema (EC),P_215,EC (291),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (291).jpg,val
+Eczema (EC),P_215,EC (292),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (292).jpg,val
+Eczema (EC),P_215,EC (293),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (293).jpg,val
+Eczema (EC),P_215,EC (294),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (294).jpg,val
+Eczema (EC),P_215,EC (295),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (295).jpg,val
+Eczema (EC),P_215,EC (296),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (296).jpg,val
+Eczema (EC),P_215,EC (297),3.0,Male,Sole,Eczema,dataset_used/val/Eczema/EC (297).jpg,val
+Eczema (EC),P_215,EC (298),3.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (298).jpg,val
+Eczema (EC),P_216,EC (299),3.5,Female,Ear,Eczema,dataset_used/val/Eczema/EC (299).jpg,val
+Eczema (EC),P_216,EC (300),3.5,Female,Ear,Eczema,dataset_used/val/Eczema/EC (300).jpg,val
+Eczema (EC),P_216,EC (301),3.5,Female,Ear,Eczema,dataset_used/val/Eczema/EC (301).jpg,val
+Eczema (EC),P_217,EC (302),35.0,Female,Palm,Eczema,dataset_used/train/Eczema/EC (302).jpg,train
+Eczema (EC),P_217,EC (303),35.0,Female,Palm,Eczema,dataset_used/train/Eczema/EC (303).jpg,train
+Eczema (EC),P_217,EC (304),35.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (304).jpg,train
+Eczema (EC),P_217,EC (305),35.0,Female,Palm,Eczema,dataset_used/train/Eczema/EC (305).jpg,train
+Eczema (EC),P_217,EC (306),35.0,Female,Palm,Eczema,dataset_used/train/Eczema/EC (306).jpg,train
+Eczema (EC),P_218,EC (307),2.5,Male,Foot,Eczema,dataset_used/train/Eczema/EC (307).jpg,train
+Eczema (EC),P_218,EC (308),2.5,Male,Foot,Eczema,dataset_used/train/Eczema/EC (308).jpg,train
+Eczema (EC),P_218,EC (309),2.5,Male,Foot,Eczema,dataset_used/train/Eczema/EC (309).jpg,train
+Eczema (EC),P_219,EC (310),9.0,Male,Toe,Eczema,dataset_used/train/Eczema/EC (310).jpg,train
+Eczema (EC),P_219,EC (311),9.0,Male,Toe,Eczema,dataset_used/train/Eczema/EC (311).jpg,train
+Eczema (EC),P_219,EC (312),9.0,Male,Toe,Eczema,dataset_used/train/Eczema/EC (312).jpg,train
+Eczema (EC),P_219,EC (313),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (313).jpg,train
+Eczema (EC),P_219,EC (314),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (314).jpg,train
+Eczema (EC),P_219,EC (315),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (315).jpg,train
+Eczema (EC),P_219,EC (316),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (316).jpg,train
+Eczema (EC),P_219,EC (317),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (317).jpg,train
+Eczema (EC),P_219,EC (318),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (318).jpg,train
+Eczema (EC),P_219,EC (319),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (319).jpg,train
+Eczema (EC),P_219,EC (320),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (320).jpg,train
+Eczema (EC),P_219,EC (321),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (321).jpg,train
+Eczema (EC),P_219,EC (322),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (322).jpg,train
+Eczema (EC),P_219,EC (323),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (323).jpg,train
+Eczema (EC),P_219,EC (324),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (324).jpg,train
+Eczema (EC),P_219,EC (325),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (325).jpg,train
+Eczema (EC),P_219,EC (326),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (326).jpg,train
+Eczema (EC),P_219,EC (327),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (327).jpg,train
+Eczema (EC),P_219,EC (328),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (328).jpg,train
+Eczema (EC),P_219,EC (329),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (329).jpg,train
+Eczema (EC),P_219,EC (330),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (330).jpg,train
+Eczema (EC),P_219,EC (331),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (331).jpg,train
+Eczema (EC),P_219,EC (332),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (332).jpg,train
+Eczema (EC),P_219,EC (333),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (333).jpg,train
+Eczema (EC),P_219,EC (334),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (334).jpg,train
+Eczema (EC),P_219,EC (335),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (335).jpg,train
+Eczema (EC),P_219,EC (336),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (336).jpg,train
+Eczema (EC),P_219,EC (337),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (337).jpg,train
+Eczema (EC),P_219,EC (338),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (338).jpg,train
+Eczema (EC),P_219,EC (339),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (339).jpg,train
+Eczema (EC),P_219,EC (340),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (340).jpg,train
+Eczema (EC),P_219,EC (341),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (341).jpg,train
+Eczema (EC),P_219,EC (342),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (342).jpg,train
+Eczema (EC),P_219,EC (343),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (343).jpg,train
+Eczema (EC),P_219,EC (344),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (344).jpg,train
+Eczema (EC),P_219,EC (345),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (345).jpg,train
+Eczema (EC),P_219,EC (346),9.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (346).jpg,train
+Eczema (EC),P_220,EC (347),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (347).jpg,train
+Eczema (EC),P_220,EC (348),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (348).jpg,train
+Eczema (EC),P_220,EC (349),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (349).jpg,train
+Eczema (EC),P_220,EC (350),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (350).jpg,train
+Eczema (EC),P_220,EC (351),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (351).jpg,train
+Eczema (EC),P_220,EC (352),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (352).jpg,train
+Eczema (EC),P_220,EC (353),32.0,Female,Finger,Eczema,dataset_used/train/Eczema/EC (353).jpg,train
+Eczema (EC),P_221,EC (354),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (354).jpg,val
+Eczema (EC),P_221,EC (355),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (355).jpg,val
+Eczema (EC),P_221,EC (356),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (356).jpg,val
+Eczema (EC),P_221,EC (357),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (357).jpg,val
+Eczema (EC),P_221,EC (358),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (358).jpg,val
+Eczema (EC),P_221,EC (359),50.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (359).jpg,val
+Eczema (EC),P_222,EC (360),80.0,Female,Chin,Eczema,dataset_used/train/Eczema/EC (360).jpg,train
+Eczema (EC),P_222,EC (361),80.0,Female,Chin,Eczema,dataset_used/train/Eczema/EC (361).jpg,train
+Eczema (EC),P_222,EC (362),80.0,Female,Chin,Eczema,dataset_used/train/Eczema/EC (362).jpg,train
+Eczema (EC),P_222,EC (363),80.0,Female,Chin,Eczema,dataset_used/train/Eczema/EC (363).jpg,train
+Eczema (EC),P_223,EC (364),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (364).jpg,train
+Eczema (EC),P_223,EC (365),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (365).jpg,train
+Eczema (EC),P_223,EC (366),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (366).jpg,train
+Eczema (EC),P_223,EC (367),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (367).jpg,train
+Eczema (EC),P_223,EC (368),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (368).jpg,train
+Eczema (EC),P_223,EC (369),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (369).jpg,train
+Eczema (EC),P_223,EC (370),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (370).jpg,train
+Eczema (EC),P_223,EC (371),40.0,Female,Forearm,Eczema,dataset_used/train/Eczema/EC (371).jpg,train
+Eczema (EC),P_224,EC (372),20.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (372).jpg,val
+Eczema (EC),P_224,EC (373),20.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (373).jpg,val
+Eczema (EC),P_224,EC (374),20.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (374).jpg,val
+Eczema (EC),P_224,EC (375),20.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (375).jpg,val
+Eczema (EC),P_225,EC (376),2.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (376).jpg,train
+Eczema (EC),P_225,EC (377),2.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (377).jpg,train
+Eczema (EC),P_226,EC (378),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (378).jpg,val
+Eczema (EC),P_226,EC (379),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (379).jpg,val
+Eczema (EC),P_226,EC (380),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (380).jpg,val
+Eczema (EC),P_226,EC (381),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (381).jpg,val
+Eczema (EC),P_226,EC (382),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (382).jpg,val
+Eczema (EC),P_226,EC (383),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (383).jpg,val
+Eczema (EC),P_226,EC (384),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (384).jpg,val
+Eczema (EC),P_226,EC (385),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (385).jpg,val
+Eczema (EC),P_226,EC (386),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (386).jpg,val
+Eczema (EC),P_226,EC (387),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (387).jpg,val
+Eczema (EC),P_226,EC (388),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (388).jpg,val
+Eczema (EC),P_226,EC (389),8.0,Female,Back,Eczema,dataset_used/val/Eczema/EC (389).jpg,val
+Eczema (EC),P_227,EC (390),1.0,Male,Palm,Eczema,dataset_used/train/Eczema/EC (390).jpg,train
+Eczema (EC),P_227,EC (391),1.0,Male,Palm & Finger,Eczema,dataset_used/train/Eczema/EC (391).jpg,train
+Eczema (EC),P_227,EC (392),1.0,Male,Palm & Finger,Eczema,dataset_used/train/Eczema/EC (392).jpg,train
+Eczema (EC),P_227,EC (393),1.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (393).jpg,train
+Eczema (EC),P_227,EC (394),1.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (394).jpg,train
+Eczema (EC),P_227,EC (395),1.0,Male,Belly,Eczema,dataset_used/train/Eczema/EC (395).jpg,train
+Eczema (EC),P_228,EC (396),7.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (396).jpg,train
+Eczema (EC),P_229,EC (397),21.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (397).jpg,val
+Eczema (EC),P_229,EC (398),21.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (398).jpg,val
+Eczema (EC),P_229,EC (399),21.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (399).jpg,val
+Eczema (EC),P_229,EC (400),21.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (400).jpg,val
+Eczema (EC),P_229,EC (401),21.0,Male,Shin,Eczema,dataset_used/val/Eczema/EC (401).jpg,val
+Eczema (EC),P_230,EC (402),24.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (402).jpg,train
+Eczema (EC),P_230,EC (403),24.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (403).jpg,train
+Eczema (EC),P_230,EC (404),24.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (404).jpg,train
+Eczema (EC),P_230,EC (405),24.0,Male,Forearm,Eczema,dataset_used/train/Eczema/EC (405).jpg,train
+Eczema (EC),P_231,EC (406),65.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (406).jpg,test
+Eczema (EC),P_231,EC (407),65.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (407).jpg,test
+Eczema (EC),P_231,EC (408),65.0,Female,Foot,Eczema,dataset_used/test/Eczema/EC (408).jpg,test
+Eczema (EC),P_232,EC (409),10.0,Male,Ear,Eczema,dataset_used/train/Eczema/EC (409).jpg,train
+Eczema (EC),P_232,EC (410),10.0,Male,Ear,Eczema,dataset_used/train/Eczema/EC (410).jpg,train
+Eczema (EC),P_232,EC (411),10.0,Male,Ear,Eczema,dataset_used/train/Eczema/EC (411).jpg,train
+Eczema (EC),P_232,EC (412),10.0,Male,Ear,Eczema,dataset_used/train/Eczema/EC (412).jpg,train
+Eczema (EC),P_232,EC (413),10.0,Male,Ear,Eczema,dataset_used/train/Eczema/EC (413).jpg,train
+Eczema (EC),P_232,EC (414),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (414).jpg,train
+Eczema (EC),P_232,EC (415),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (415).jpg,train
+Eczema (EC),P_232,EC (416),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (416).jpg,train
+Eczema (EC),P_232,EC (417),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (417).jpg,train
+Eczema (EC),P_232,EC (418),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (418).jpg,train
+Eczema (EC),P_232,EC (419),10.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (419).jpg,train
+Eczema (EC),P_233,EC (420),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (420).jpg,train
+Eczema (EC),P_233,EC (421),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (421).jpg,train
+Eczema (EC),P_233,EC (422),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (422).jpg,train
+Eczema (EC),P_233,EC (423),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (423).jpg,train
+Eczema (EC),P_233,EC (424),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (424).jpg,train
+Eczema (EC),P_233,EC (425),35.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (425).jpg,train
+Eczema (EC),P_234,EC (426),2.5,Male,Ear,Eczema,dataset_used/train/Eczema/EC (426).jpg,train
+Eczema (EC),P_234,EC (427),2.5,Male,Ear,Eczema,dataset_used/train/Eczema/EC (427).jpg,train
+Eczema (EC),P_234,EC (428),2.5,Male,Ear,Eczema,dataset_used/train/Eczema/EC (428).jpg,train
+Eczema (EC),P_234,EC (429),2.5,Male,Ear,Eczema,dataset_used/train/Eczema/EC (429).jpg,train
+Eczema (EC),P_235,EC (430),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (430).jpg,val
+Eczema (EC),P_235,EC (431),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (431).jpg,val
+Eczema (EC),P_235,EC (432),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (432).jpg,val
+Eczema (EC),P_235,EC (433),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (433).jpg,val
+Eczema (EC),P_235,EC (434),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (434).jpg,val
+Eczema (EC),P_235,EC (435),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (435).jpg,val
+Eczema (EC),P_235,EC (436),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (436).jpg,val
+Eczema (EC),P_235,EC (437),10.0,Male,Foot,Eczema,dataset_used/val/Eczema/EC (437).jpg,val
+Eczema (EC),P_236,EC (438),4.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (438).jpg,train
+Eczema (EC),P_236,EC (439),4.0,Female,Toe,Eczema,dataset_used/train/Eczema/EC (439).jpg,train
+Eczema (EC),P_236,EC (440),4.0,Female,Foot,Eczema,dataset_used/train/Eczema/EC (440).jpg,train
+Eczema (EC),P_237,EC (441),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (441).jpg,train
+Eczema (EC),P_237,EC (442),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (442).jpg,train
+Eczema (EC),P_237,EC (443),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (443).jpg,train
+Eczema (EC),P_237,EC (444),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (444).jpg,train
+Eczema (EC),P_237,EC (445),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (445).jpg,train
+Eczema (EC),P_237,EC (446),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (446).jpg,train
+Eczema (EC),P_237,EC (447),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (447).jpg,train
+Eczema (EC),P_237,EC (448),5.0,Male,Finger,Eczema,dataset_used/train/Eczema/EC (448).jpg,train
+Eczema (EC),P_238,EC (449),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (449).jpg,train
+Eczema (EC),P_238,EC (450),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (450).jpg,train
+Eczema (EC),P_238,EC (451),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (451).jpg,train
+Eczema (EC),P_238,EC (452),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (452).jpg,train
+Eczema (EC),P_238,EC (453),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (453).jpg,train
+Eczema (EC),P_238,EC (454),20.0,Female,Belly,Eczema,dataset_used/train/Eczema/EC (454).jpg,train
+Eczema (EC),P_239,EC (455),10.0,Male,Foot,Eczema,dataset_used/test/Eczema/EC (455).jpg,test
+Eczema (EC),P_239,EC (456),10.0,Male,Foot,Eczema,dataset_used/test/Eczema/EC (456).jpg,test
+Eczema (EC),P_240,EC (457),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (457).jpg,train
+Eczema (EC),P_240,EC (458),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (458).jpg,train
+Eczema (EC),P_240,EC (459),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (459).jpg,train
+Eczema (EC),P_240,EC (460),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (460).jpg,train
+Eczema (EC),P_240,EC (461),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (461).jpg,train
+Eczema (EC),P_240,EC (462),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (462).jpg,train
+Eczema (EC),P_240,EC (463),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (463).jpg,train
+Eczema (EC),P_240,EC (464),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (464).jpg,train
+Eczema (EC),P_240,EC (465),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (465).jpg,train
+Eczema (EC),P_240,EC (466),28.0,Male,Foot,Eczema,dataset_used/train/Eczema/EC (466).jpg,train
+Scabies (SC),P_241,SC (1),16.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (1).jpg,val
+Scabies (SC),P_241,SC (2),16.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (2).jpg,val
+Scabies (SC),P_241,SC (3),16.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (3).jpg,val
+Scabies (SC),P_242,SC (4),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (4).jpg,test
+Scabies (SC),P_242,SC (5),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (5).jpg,test
+Scabies (SC),P_242,SC (6),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (6).jpg,test
+Scabies (SC),P_242,SC (7),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (7).jpg,test
+Scabies (SC),P_242,SC (8),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (8).jpg,test
+Scabies (SC),P_242,SC (9),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (9).jpg,test
+Scabies (SC),P_242,SC (10),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (10).jpg,test
+Scabies (SC),P_242,SC (11),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (11).jpg,test
+Scabies (SC),P_242,SC (12),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (12).jpg,test
+Scabies (SC),P_242,SC (13),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (13).jpg,test
+Scabies (SC),P_242,SC (14),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (14).jpg,test
+Scabies (SC),P_242,SC (15),8.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (15).jpg,test
+Scabies (SC),P_243,SC (16),7.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (16).jpg,val
+Scabies (SC),P_243,SC (17),7.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (17).jpg,val
+Scabies (SC),P_244,SC (18),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (18).jpg,train
+Scabies (SC),P_244,SC (19),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (19).jpg,train
+Scabies (SC),P_244,SC (20),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (20).jpg,train
+Scabies (SC),P_244,SC (21),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (21).jpg,train
+Scabies (SC),P_244,SC (22),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (22).jpg,train
+Scabies (SC),P_245,SC (23),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (23).jpg,train
+Scabies (SC),P_245,SC (24),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (24).jpg,train
+Scabies (SC),P_245,SC (25),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (25).jpg,train
+Scabies (SC),P_245,SC (26),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (26).jpg,train
+Scabies (SC),P_245,SC (27),12.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (27).jpg,train
+Scabies (SC),P_245,SC (28),12.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (28).jpg,train
+Scabies (SC),P_246,SC (29),0.1,Male,Hand,Scabies,dataset_used/train/Scabies/SC (29).jpg,train
+Scabies (SC),P_247,SC (30),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (30).jpg,val
+Scabies (SC),P_247,SC (31),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (31).jpg,val
+Scabies (SC),P_247,SC (32),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (32).jpg,val
+Scabies (SC),P_247,SC (33),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (33).jpg,val
+Scabies (SC),P_247,SC (34),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (34).jpg,val
+Scabies (SC),P_247,SC (35),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (35).jpg,val
+Scabies (SC),P_248,SC (36),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (36).jpg,train
+Scabies (SC),P_248,SC (37),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (37).jpg,train
+Scabies (SC),P_248,SC (38),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (38).jpg,train
+Scabies (SC),P_248,SC (39),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (39).jpg,train
+Scabies (SC),P_248,SC (40),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (40).jpg,train
+Scabies (SC),P_248,SC (41),13.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (41).jpg,train
+Scabies (SC),P_249,SC (42),25.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (42).jpg,train
+Scabies (SC),P_249,SC (43),25.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (43).jpg,train
+Scabies (SC),P_249,SC (44),25.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (44).jpg,train
+Scabies (SC),P_249,SC (45),25.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (45).jpg,train
+Scabies (SC),P_249,SC (46),25.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (46).jpg,train
+Scabies (SC),P_250,SC (47),2.5,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (47).jpg,train
+Scabies (SC),P_250,SC (48),2.5,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (48).jpg,train
+Scabies (SC),P_250,SC (49),2.5,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (49).jpg,train
+Scabies (SC),P_250,SC (50),2.5,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (50).jpg,train
+Scabies (SC),P_250,SC (51),2.5,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (51).jpg,train
+Scabies (SC),P_250,SC (52),2.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (52).jpg,train
+Scabies (SC),P_250,SC (53),2.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (53).jpg,train
+Scabies (SC),P_250,SC (54),2.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (54).jpg,train
+Scabies (SC),P_251,SC (55),3.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (55).jpg,val
+Scabies (SC),P_251,SC (56),3.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (56).jpg,val
+Scabies (SC),P_252,SC (57),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (57).jpg,train
+Scabies (SC),P_252,SC (58),6.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (58).jpg,train
+Scabies (SC),P_253,SC (59),2.0,Male,Belly,Scabies,dataset_used/train/Scabies/SC (59).jpg,train
+Scabies (SC),P_253,SC (60),2.0,Male,Belly,Scabies,dataset_used/train/Scabies/SC (60).jpg,train
+Scabies (SC),P_254,SC (61),26.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (61).jpg,train
+Scabies (SC),P_254,SC (62),26.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (62).jpg,train
+Scabies (SC),P_254,SC (63),26.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (63).jpg,train
+Scabies (SC),P_254,SC (64),26.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (64).jpg,train
+Scabies (SC),P_254,SC (65),26.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (65).jpg,train
+Scabies (SC),P_255,SC (66),11.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (66).jpg,train
+Scabies (SC),P_255,SC (67),11.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (67).jpg,train
+Scabies (SC),P_255,SC (68),11.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (68).jpg,train
+Scabies (SC),P_255,SC (69),11.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (69).jpg,train
+Scabies (SC),P_256,SC (70),6.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (70).jpg,test
+Scabies (SC),P_256,SC (71),6.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (71).jpg,test
+Scabies (SC),P_257,SC (72),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (72).jpg,train
+Scabies (SC),P_257,SC (73),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (73).jpg,train
+Scabies (SC),P_257,SC (74),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (74).jpg,train
+Scabies (SC),P_257,SC (75),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (75).jpg,train
+Scabies (SC),P_257,SC (76),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (76).jpg,train
+Scabies (SC),P_257,SC (77),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (77).jpg,train
+Scabies (SC),P_257,SC (78),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (78).jpg,train
+Scabies (SC),P_257,SC (79),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (79).jpg,train
+Scabies (SC),P_258,SC (80),3.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (80).jpg,train
+Scabies (SC),P_258,SC (81),3.0,Female,Leg,Scabies,dataset_used/train/Scabies/SC (81).jpg,train
+Scabies (SC),P_258,SC (82),3.0,Female,Leg,Scabies,dataset_used/train/Scabies/SC (82).jpg,train
+Scabies (SC),P_258,SC (83),3.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (83).jpg,train
+Scabies (SC),P_258,SC (84),3.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (84).jpg,train
+Scabies (SC),P_259,SC (85),27.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (85).jpg,val
+Scabies (SC),P_259,SC (86),27.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (86).jpg,val
+Scabies (SC),P_259,SC (87),27.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (87).jpg,val
+Scabies (SC),P_259,SC (88),27.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (88).jpg,val
+Scabies (SC),P_259,SC (89),27.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (89).jpg,val
+Scabies (SC),P_260,SC (90),32.0,Male,Arm,Scabies,dataset_used/test/Scabies/SC (90).jpg,test
+Scabies (SC),P_261,SC (91),1.5,Male,Palm,Scabies,dataset_used/train/Scabies/SC (91).jpg,train
+Scabies (SC),P_261,SC (92),1.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (92).jpg,train
+Scabies (SC),P_262,SC (93),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (93).jpg,train
+Scabies (SC),P_262,SC (94),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (94).jpg,train
+Scabies (SC),P_262,SC (95),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (95).jpg,train
+Scabies (SC),P_262,SC (96),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (96).jpg,train
+Scabies (SC),P_262,SC (97),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (97).jpg,train
+Scabies (SC),P_262,SC (98),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (98).jpg,train
+Scabies (SC),P_262,SC (99),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (99).jpg,train
+Scabies (SC),P_262,SC (100),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (100).jpg,train
+Scabies (SC),P_262,SC (101),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (101).jpg,train
+Scabies (SC),P_262,SC (102),80.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (102).jpg,train
+Scabies (SC),P_263,SC (103),31.0,Female,Forearm,Scabies,dataset_used/val/Scabies/SC (103).jpg,val
+Scabies (SC),P_263,SC (104),31.0,Female,Forearm,Scabies,dataset_used/val/Scabies/SC (104).jpg,val
+Scabies (SC),P_263,SC (105),31.0,Female,Forearm,Scabies,dataset_used/val/Scabies/SC (105).jpg,val
+Scabies (SC),P_264,SC (106),26.0,Male,Arm,Scabies,dataset_used/train/Scabies/SC (106).jpg,train
+Scabies (SC),P_265,SC (107),30.0,Female,Leg,Scabies,dataset_used/train/Scabies/SC (107).jpg,train
+Scabies (SC),P_266,SC (108),2.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (108).jpg,train
+Scabies (SC),P_266,SC (109),2.5,Male,Hand,Scabies,dataset_used/train/Scabies/SC (109).jpg,train
+Scabies (SC),P_267,SC (110),30.0,Female,Arm,Scabies,dataset_used/train/Scabies/SC (110).jpg,train
+Scabies (SC),P_267,SC (111),30.0,Female,Arm,Scabies,dataset_used/train/Scabies/SC (111).jpg,train
+Scabies (SC),P_267,SC (112),30.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (112).jpg,train
+Scabies (SC),P_268,SC (113),2.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (113).jpg,train
+Scabies (SC),P_268,SC (114),2.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (114).jpg,train
+Scabies (SC),P_268,SC (115),2.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (115).jpg,train
+Scabies (SC),P_268,SC (116),2.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (116).jpg,train
+Scabies (SC),P_269,SC (117),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (117).jpg,train
+Scabies (SC),P_269,SC (118),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (118).jpg,train
+Scabies (SC),P_269,SC (119),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (119).jpg,train
+Scabies (SC),P_269,SC (120),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (120).jpg,train
+Scabies (SC),P_269,SC (121),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (121).jpg,train
+Scabies (SC),P_269,SC (122),6.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (122).jpg,train
+Scabies (SC),P_269,SC (123),0.4,Female,Foot,Scabies,dataset_used/train/Scabies/SC (123).jpg,train
+Scabies (SC),P_270,SC (124),30.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (124).jpg,train
+Scabies (SC),P_270,SC (125),30.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (125).jpg,train
+Scabies (SC),P_270,SC (126),30.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (126).jpg,train
+Scabies (SC),P_270,SC (127),30.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (127).jpg,train
+Scabies (SC),P_271,SC (128),60.0,Female,Forearm,Scabies,dataset_used/val/Scabies/SC (128).jpg,val
+Scabies (SC),P_272,SC (129),0.6,Female,Finger,Scabies,dataset_used/train/Scabies/SC (129).jpg,train
+Scabies (SC),P_273,SC (130),23.0,Male,Finger,Scabies,dataset_used/test/Scabies/SC (130).jpg,test
+Scabies (SC),P_273,SC (131),23.0,Male,Finger,Scabies,dataset_used/test/Scabies/SC (131).jpg,test
+Scabies (SC),P_273,SC (132),23.0,Male,Finger,Scabies,dataset_used/test/Scabies/SC (132).jpg,test
+Scabies (SC),P_273,SC (133),23.0,Male,Finger,Scabies,dataset_used/test/Scabies/SC (133).jpg,test
+Scabies (SC),P_274,SC (134),7.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (134).jpg,train
+Scabies (SC),P_274,SC (135),7.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (135).jpg,train
+Scabies (SC),P_275,SC (136),22.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (136).jpg,train
+Scabies (SC),P_275,SC (137),22.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (137).jpg,train
+Scabies (SC),P_275,SC (138),22.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (138).jpg,train
+Scabies (SC),P_275,SC (139),22.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (139).jpg,train
+Scabies (SC),P_276,SC (140),2.0,Male,Back,Scabies,dataset_used/test/Scabies/SC (140).jpg,test
+Scabies (SC),P_276,SC (141),2.0,Male,Hip,Scabies,dataset_used/test/Scabies/SC (141).jpg,test
+Scabies (SC),P_277,SC (142),1.0,Female,Leg,Scabies,dataset_used/train/Scabies/SC (142).jpg,train
+Scabies (SC),P_277,SC (143),1.0,Female,Leg,Scabies,dataset_used/train/Scabies/SC (143).jpg,train
+Scabies (SC),P_278,SC (144),12.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (144).jpg,train
+Scabies (SC),P_278,SC (145),12.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (145).jpg,train
+Scabies (SC),P_278,SC (146),12.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (146).jpg,train
+Scabies (SC),P_278,SC (147),12.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (147).jpg,train
+Scabies (SC),P_278,SC (148),12.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (148).jpg,train
+Scabies (SC),P_278,SC (149),12.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (149).jpg,train
+Scabies (SC),P_278,SC (150),12.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (150).jpg,train
+Scabies (SC),P_279,SC (151),20.0,Female,Forearm,Scabies,dataset_used/test/Scabies/SC (151).jpg,test
+Scabies (SC),P_279,SC (152),20.0,Female,Forearm,Scabies,dataset_used/test/Scabies/SC (152).jpg,test
+Scabies (SC),P_279,SC (153),20.0,Female,Forearm,Scabies,dataset_used/test/Scabies/SC (153).jpg,test
+Scabies (SC),P_279,SC (154),20.0,Female,Forearm,Scabies,dataset_used/test/Scabies/SC (154).jpg,test
+Scabies (SC),P_280,SC (155),32.0,Female,Leg,Scabies,dataset_used/val/Scabies/SC (155).jpg,val
+Scabies (SC),P_280,SC (156),32.0,Female,Leg,Scabies,dataset_used/val/Scabies/SC (156).jpg,val
+Scabies (SC),P_280,SC (157),32.0,Female,Leg,Scabies,dataset_used/val/Scabies/SC (157).jpg,val
+Scabies (SC),P_281,SC (158),14.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (158).jpg,train
+Scabies (SC),P_281,SC (159),14.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (159).jpg,train
+Scabies (SC),P_281,SC (160),14.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (160).jpg,train
+Scabies (SC),P_281,SC (161),14.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (161).jpg,train
+Scabies (SC),P_281,SC (162),14.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (162).jpg,train
+Scabies (SC),P_282,SC (163),17.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (163).jpg,val
+Scabies (SC),P_282,SC (164),17.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (164).jpg,val
+Scabies (SC),P_283,SC (165),6.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (165).jpg,train
+Scabies (SC),P_283,SC (166),6.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (166).jpg,train
+Scabies (SC),P_283,SC (167),6.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (167).jpg,train
+Scabies (SC),P_284,SC (168),9.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (168).jpg,train
+Scabies (SC),P_284,SC (169),9.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (169).jpg,train
+Scabies (SC),P_284,SC (170),9.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (170).jpg,train
+Scabies (SC),P_285,SC (171),22.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (171).jpg,train
+Scabies (SC),P_285,SC (172),22.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (172).jpg,train
+Scabies (SC),P_286,SC (173),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (173).jpg,train
+Scabies (SC),P_286,SC (174),12.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (174).jpg,train
+Scabies (SC),P_287,SC (175),1.6,Male,Foot,Scabies,dataset_used/train/Scabies/SC (175).jpg,train
+Scabies (SC),P_288,SC (176),17.0,Male,Forearm,Scabies,dataset_used/test/Scabies/SC (176).jpg,test
+Scabies (SC),P_288,SC (177),17.0,Male,Forearm,Scabies,dataset_used/test/Scabies/SC (177).jpg,test
+Scabies (SC),P_289,SC (178),13.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (178).jpg,train
+Scabies (SC),P_289,SC (179),13.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (179).jpg,train
+Scabies (SC),P_289,SC (180),13.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (180).jpg,train
+Scabies (SC),P_289,SC (181),13.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (181).jpg,train
+Scabies (SC),P_290,SC (182),42.0,Female,Leg,Scabies,dataset_used/test/Scabies/SC (182).jpg,test
+Scabies (SC),P_291,SC (183),8.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (183).jpg,train
+Scabies (SC),P_291,SC (184),8.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (184).jpg,train
+Scabies (SC),P_291,SC (185),8.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (185).jpg,train
+Scabies (SC),P_292,SC (186),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (186).jpg,test
+Scabies (SC),P_292,SC (187),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (187).jpg,test
+Scabies (SC),P_292,SC (188),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (188).jpg,test
+Scabies (SC),P_292,SC (189),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (189).jpg,test
+Scabies (SC),P_292,SC (190),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (190).jpg,test
+Scabies (SC),P_292,SC (191),16.0,Male,Palm,Scabies,dataset_used/test/Scabies/SC (191).jpg,test
+Scabies (SC),P_293,SC (192),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (192).jpg,train
+Scabies (SC),P_293,SC (193),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (193).jpg,train
+Scabies (SC),P_293,SC (194),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (194).jpg,train
+Scabies (SC),P_293,SC (195),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (195).jpg,train
+Scabies (SC),P_293,SC (196),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (196).jpg,train
+Scabies (SC),P_293,SC (197),12.0,Male,Hand & Finger,Scabies,dataset_used/train/Scabies/SC (197).jpg,train
+Scabies (SC),P_294,SC (198),60.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (198).jpg,train
+Scabies (SC),P_295,SC (199),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (199).jpg,train
+Scabies (SC),P_295,SC (200),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (200).jpg,train
+Scabies (SC),P_296,SC (201),10.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (201).jpg,train
+Scabies (SC),P_296,SC (202),10.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (202).jpg,train
+Scabies (SC),P_296,SC (203),10.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (203).jpg,train
+Scabies (SC),P_296,SC (204),10.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (204).jpg,train
+Scabies (SC),P_296,SC (205),10.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (205).jpg,train
+Scabies (SC),P_296,SC (206),10.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (206).jpg,train
+Scabies (SC),P_297,SC (207),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (207).jpg,test
+Scabies (SC),P_297,SC (208),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (208).jpg,test
+Scabies (SC),P_297,SC (209),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (209).jpg,test
+Scabies (SC),P_297,SC (210),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (210).jpg,test
+Scabies (SC),P_297,SC (211),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (211).jpg,test
+Scabies (SC),P_297,SC (212),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (212).jpg,test
+Scabies (SC),P_297,SC (213),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (213).jpg,test
+Scabies (SC),P_297,SC (214),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (214).jpg,test
+Scabies (SC),P_297,SC (215),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (215).jpg,test
+Scabies (SC),P_297,SC (216),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (216).jpg,test
+Scabies (SC),P_297,SC (217),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (217).jpg,test
+Scabies (SC),P_297,SC (218),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (218).jpg,test
+Scabies (SC),P_297,SC (219),8.0,Female,Hand & Finger,Scabies,dataset_used/test/Scabies/SC (219).jpg,test
+Scabies (SC),P_297,SC (220),8.0,Female,Hand & Finger,Scabies,dataset_used/test/Scabies/SC (220).jpg,test
+Scabies (SC),P_297,SC (221),8.0,Female,Hand & Finger,Scabies,dataset_used/test/Scabies/SC (221).jpg,test
+Scabies (SC),P_297,SC (222),8.0,Female,Hand & Finger,Scabies,dataset_used/test/Scabies/SC (222).jpg,test
+Scabies (SC),P_298,SC (223),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (223).jpg,train
+Scabies (SC),P_298,SC (224),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (224).jpg,train
+Scabies (SC),P_298,SC (225),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (225).jpg,train
+Scabies (SC),P_298,SC (226),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (226).jpg,train
+Scabies (SC),P_298,SC (227),7.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (227).jpg,train
+Scabies (SC),P_298,SC (228),7.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (228).jpg,train
+Scabies (SC),P_298,SC (229),7.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (229).jpg,train
+Scabies (SC),P_298,SC (230),7.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (230).jpg,train
+Scabies (SC),P_298,SC (231),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (231).jpg,train
+Scabies (SC),P_298,SC (232),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (232).jpg,train
+Scabies (SC),P_298,SC (233),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (233).jpg,train
+Scabies (SC),P_298,SC (234),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (234).jpg,train
+Scabies (SC),P_298,SC (235),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (235).jpg,train
+Scabies (SC),P_298,SC (236),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (236).jpg,train
+Scabies (SC),P_298,SC (237),7.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (237).jpg,train
+Scabies (SC),P_299,SC (238),8.0,Female,Hand,Scabies,dataset_used/test/Scabies/SC (238).jpg,test
+Scabies (SC),P_299,SC (239),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (239).jpg,test
+Scabies (SC),P_299,SC (240),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (240).jpg,test
+Scabies (SC),P_299,SC (241),8.0,Female,Palm,Scabies,dataset_used/test/Scabies/SC (241).jpg,test
+Scabies (SC),P_300,SC (242),2.0,Male,Foot & Leg,Scabies,dataset_used/test/Scabies/SC (242).jpg,test
+Scabies (SC),P_300,SC (243),2.0,Male,Foot & Leg,Scabies,dataset_used/test/Scabies/SC (243).jpg,test
+Scabies (SC),P_300,SC (244),2.0,Male,Foot & Leg,Scabies,dataset_used/test/Scabies/SC (244).jpg,test
+Scabies (SC),P_301,SC (245),11.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (245).jpg,train
+Scabies (SC),P_301,SC (246),11.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (246).jpg,train
+Scabies (SC),P_302,SC (247),36.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (247).jpg,train
+Scabies (SC),P_302,SC (248),36.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (248).jpg,train
+Scabies (SC),P_302,SC (249),36.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (249).jpg,train
+Scabies (SC),P_303,SC (250),0.6,Female,Hand,Scabies,dataset_used/train/Scabies/SC (250).jpg,train
+Scabies (SC),P_304,SC (251),2.5,Male,Back,Scabies,dataset_used/train/Scabies/SC (251).jpg,train
+Scabies (SC),P_304,SC (252),2.5,Male,Back,Scabies,dataset_used/train/Scabies/SC (252).jpg,train
+Scabies (SC),P_304,SC (253),2.5,Male,Back,Scabies,dataset_used/train/Scabies/SC (253).jpg,train
+Scabies (SC),P_305,SC (254),8.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (254).jpg,train
+Scabies (SC),P_305,SC (255),8.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (255).jpg,train
+Scabies (SC),P_305,SC (256),8.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (256).jpg,train
+Scabies (SC),P_306,SC (257),1.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (257).jpg,train
+Scabies (SC),P_307,SC (258),32.0,Male,Hand,Scabies,dataset_used/test/Scabies/SC (258).jpg,test
+Scabies (SC),P_308,SC (259),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (259).jpg,train
+Scabies (SC),P_308,SC (260),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (260).jpg,train
+Scabies (SC),P_308,SC (261),20.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (261).jpg,train
+Scabies (SC),P_309,SC (262),2.0,Female,Back,Scabies,dataset_used/train/Scabies/SC (262).jpg,train
+Scabies (SC),P_309,SC (263),2.0,Female,Back,Scabies,dataset_used/train/Scabies/SC (263).jpg,train
+Scabies (SC),P_309,SC (264),2.0,Female,Back,Scabies,dataset_used/train/Scabies/SC (264).jpg,train
+Scabies (SC),P_309,SC (265),2.0,Female,Back,Scabies,dataset_used/train/Scabies/SC (265).jpg,train
+Scabies (SC),P_309,SC (266),2.0,Female,Back,Scabies,dataset_used/train/Scabies/SC (266).jpg,train
+Scabies (SC),P_310,SC (267),9.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (267).jpg,train
+Scabies (SC),P_310,SC (268),9.0,Male,Palm,Scabies,dataset_used/train/Scabies/SC (268).jpg,train
+Scabies (SC),P_310,SC (269),9.0,Male,Palm,Scabies,dataset_used/train/Scabies/SC (269).jpg,train
+Scabies (SC),P_311,SC (270),16.0,Male,Leg,Scabies,dataset_used/test/Scabies/SC (270).jpg,test
+Scabies (SC),P_312,SC (271),45.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (271).jpg,train
+Scabies (SC),P_312,SC (272),45.0,Female,Palm,Scabies,dataset_used/train/Scabies/SC (272).jpg,train
+Scabies (SC),P_313,SC (273),50.0,Male,Toe,Scabies,dataset_used/train/Scabies/SC (273).jpg,train
+Scabies (SC),P_313,SC (274),50.0,Male,Toe,Scabies,dataset_used/train/Scabies/SC (274).jpg,train
+Scabies (SC),P_313,SC (275),50.0,Male,Toe,Scabies,dataset_used/train/Scabies/SC (275).jpg,train
+Scabies (SC),P_314,SC (276),15.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (276).jpg,train
+Scabies (SC),P_314,SC (277),15.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (277).jpg,train
+Scabies (SC),P_315,SC (278),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (278).jpg,train
+Scabies (SC),P_315,SC (279),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (279).jpg,train
+Scabies (SC),P_315,SC (280),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (280).jpg,train
+Scabies (SC),P_315,SC (281),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (281).jpg,train
+Scabies (SC),P_315,SC (282),16.0,Male,Forearm,Scabies,dataset_used/train/Scabies/SC (282).jpg,train
+Scabies (SC),P_316,SC (283),8.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (283).jpg,val
+Scabies (SC),P_316,SC (284),8.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (284).jpg,val
+Scabies (SC),P_316,SC (285),8.0,Female,Hand,Scabies,dataset_used/val/Scabies/SC (285).jpg,val
+Scabies (SC),P_317,SC (286),0.6,Female,Arm,Scabies,dataset_used/train/Scabies/SC (286).jpg,train
+Scabies (SC),P_317,SC (287),0.6,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (287).jpg,train
+Scabies (SC),P_317,SC (288),0.6,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (288).jpg,train
+Scabies (SC),P_317,SC (289),0.6,Female,Arm,Scabies,dataset_used/train/Scabies/SC (289).jpg,train
+Scabies (SC),P_318,SC (290),14.0,Female,Forearm,Scabies,dataset_used/train/Scabies/SC (290).jpg,train
+Scabies (SC),P_319,SC (291),21.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (291).jpg,train
+Scabies (SC),P_319,SC (292),21.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (292).jpg,train
+Scabies (SC),P_320,SC (293),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (293).jpg,val
+Scabies (SC),P_320,SC (294),8.0,Male,Finger,Scabies,dataset_used/val/Scabies/SC (294).jpg,val
+Scabies (SC),P_320,SC (295),8.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (295).jpg,val
+Scabies (SC),P_321,SC (296),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (296).jpg,train
+Scabies (SC),P_321,SC (297),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (297).jpg,train
+Scabies (SC),P_321,SC (298),14.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (298).jpg,train
+Scabies (SC),P_321,SC (299),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (299).jpg,train
+Scabies (SC),P_321,SC (300),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (300).jpg,train
+Scabies (SC),P_321,SC (301),14.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (301).jpg,train
+Scabies (SC),P_321,SC (302),14.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (302).jpg,train
+Scabies (SC),P_321,SC (303),14.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (303).jpg,train
+Scabies (SC),P_321,SC (304),14.0,Male,Leg,Scabies,dataset_used/train/Scabies/SC (304).jpg,train
+Scabies (SC),P_321,SC (305),14.0,Male,Knee,Scabies,dataset_used/train/Scabies/SC (305).jpg,train
+Scabies (SC),P_321,SC (306),14.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (306).jpg,train
+Scabies (SC),P_321,SC (307),14.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (307).jpg,train
+Scabies (SC),P_322,SC (308),0.2,Male,Leg,Scabies,dataset_used/train/Scabies/SC (308).jpg,train
+Scabies (SC),P_322,SC (309),0.2,Male,Leg,Scabies,dataset_used/train/Scabies/SC (309).jpg,train
+Scabies (SC),P_322,SC (310),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (310).jpg,train
+Scabies (SC),P_322,SC (311),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (311).jpg,train
+Scabies (SC),P_322,SC (312),0.2,Male,Shin,Scabies,dataset_used/train/Scabies/SC (312).jpg,train
+Scabies (SC),P_322,SC (313),0.2,Male,Shin,Scabies,dataset_used/train/Scabies/SC (313).jpg,train
+Scabies (SC),P_322,SC (314),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (314).jpg,train
+Scabies (SC),P_322,SC (315),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (315).jpg,train
+Scabies (SC),P_322,SC (316),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (316).jpg,train
+Scabies (SC),P_322,SC (317),0.2,Male,Belly,Scabies,dataset_used/train/Scabies/SC (317).jpg,train
+Scabies (SC),P_323,SC (318),15.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (318).jpg,train
+Scabies (SC),P_323,SC (319),15.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (319).jpg,train
+Scabies (SC),P_323,SC (320),15.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (320).jpg,train
+Scabies (SC),P_324,SC (321),16.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (321).jpg,train
+Scabies (SC),P_324,SC (322),16.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (322).jpg,train
+Scabies (SC),P_324,SC (323),16.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (323).jpg,train
+Scabies (SC),P_324,SC (324),16.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (324).jpg,train
+Scabies (SC),P_324,SC (325),16.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (325).jpg,train
+Scabies (SC),P_325,SC (326),0.3,Male,Toe,Scabies,dataset_used/val/Scabies/SC (326).jpg,val
+Scabies (SC),P_325,SC (327),0.3,Male,Toe,Scabies,dataset_used/val/Scabies/SC (327).jpg,val
+Scabies (SC),P_325,SC (328),0.3,Male,Foot,Scabies,dataset_used/val/Scabies/SC (328).jpg,val
+Scabies (SC),P_325,SC (329),0.3,Male,Foot,Scabies,dataset_used/val/Scabies/SC (329).jpg,val
+Scabies (SC),P_326,SC (330),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (330).jpg,train
+Scabies (SC),P_326,SC (331),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (331).jpg,train
+Scabies (SC),P_326,SC (332),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (332).jpg,train
+Scabies (SC),P_326,SC (333),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (333).jpg,train
+Scabies (SC),P_326,SC (334),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (334).jpg,train
+Scabies (SC),P_327,SC (335),15.0,Female,Finger,Scabies,dataset_used/train/Scabies/SC (335).jpg,train
+Scabies (SC),P_327,SC (336),15.0,Female,Hand,Scabies,dataset_used/train/Scabies/SC (336).jpg,train
+Scabies (SC),P_328,SC (337),12.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (337).jpg,val
+Scabies (SC),P_328,SC (338),12.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (338).jpg,val
+Scabies (SC),P_328,SC (339),12.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (339).jpg,val
+Scabies (SC),P_328,SC (340),12.0,Male,Hand,Scabies,dataset_used/val/Scabies/SC (340).jpg,val
+Scabies (SC),P_329,SC (341),16.0,Male,Finger,Scabies,dataset_used/train/Scabies/SC (341).jpg,train
+Scabies (SC),P_330,SC (342),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (342).jpg,train
+Scabies (SC),P_330,SC (343),14.0,Male,Hand,Scabies,dataset_used/train/Scabies/SC (343).jpg,train
+Seborrheic Dermatitis (SD),P_331,SD (1),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (1).jpg,test
+Seborrheic Dermatitis (SD),P_331,SD (2),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (2).jpg,test
+Seborrheic Dermatitis (SD),P_331,SD (3),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (3).jpg,test
+Seborrheic Dermatitis (SD),P_331,SD (4),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (4).jpg,test
+Seborrheic Dermatitis (SD),P_331,SD (5),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (5).jpg,test
+Seborrheic Dermatitis (SD),P_331,SD (6),8.0,Female,Head,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (6).jpg,test
+Seborrheic Dermatitis (SD),P_332,SD (7),60.0,Male,Back,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (7).jpg,val
+Seborrheic Dermatitis (SD),P_332,SD (8),60.0,Male,Back,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (8).jpg,val
+Seborrheic Dermatitis (SD),P_332,SD (9),60.0,Male,Back,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (9).jpg,val
+Seborrheic Dermatitis (SD),P_332,SD (10),60.0,Male,Back,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (10).jpg,val
+Seborrheic Dermatitis (SD),P_333,SD (11),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (11).jpg,train
+Seborrheic Dermatitis (SD),P_333,SD (12),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (12).jpg,train
+Seborrheic Dermatitis (SD),P_333,SD (13),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (13).jpg,train
+Seborrheic Dermatitis (SD),P_333,SD (14),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (14).jpg,train
+Seborrheic Dermatitis (SD),P_333,SD (15),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (15).jpg,train
+Seborrheic Dermatitis (SD),P_333,SD (16),20.0,Male,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (16).jpg,train
+Seborrheic Dermatitis (SD),P_334,SD (17),26.0,Female,Foot,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (17).jpg,train
+Seborrheic Dermatitis (SD),P_334,SD (18),26.0,Female,Foot,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (18).jpg,train
+Seborrheic Dermatitis (SD),P_334,SD (19),26.0,Female,Foot,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (19).jpg,train
+Seborrheic Dermatitis (SD),P_335,SD (20),6.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (20).jpg,train
+Seborrheic Dermatitis (SD),P_335,SD (21),6.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (21).jpg,train
+Seborrheic Dermatitis (SD),P_335,SD (22),6.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (22).jpg,train
+Seborrheic Dermatitis (SD),P_335,SD (23),6.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (23).jpg,train
+Seborrheic Dermatitis (SD),P_336,SD (24),2.5,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (24).jpg,train
+Seborrheic Dermatitis (SD),P_336,SD (25),2.5,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (25).jpg,train
+Seborrheic Dermatitis (SD),P_336,SD (26),2.5,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (26).jpg,train
+Seborrheic Dermatitis (SD),P_336,SD (27),2.5,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (27).jpg,train
+Seborrheic Dermatitis (SD),P_336,SD (28),2.5,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (28).jpg,train
+Seborrheic Dermatitis (SD),P_337,SD (29),6.0,Female,Neck,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (29).jpg,train
+Seborrheic Dermatitis (SD),P_338,SD (30),25.0,Female,Back,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (30).jpg,train
+Seborrheic Dermatitis (SD),P_338,SD (31),25.0,Female,Back,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (31).jpg,train
+Seborrheic Dermatitis (SD),P_338,SD (32),25.0,Female,Back,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (32).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (33),55.0,Female,Belly,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (33).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (34),55.0,Female,Belly,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (34).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (35),55.0,Female,Arm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (35).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (36),55.0,Female,Arm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (36).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (37),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (37).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (38),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (38).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (39),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (39).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (40),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (40).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (41),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (41).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (42),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (42).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (43),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (43).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (44),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (44).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (45),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (45).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (46),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (46).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (47),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (47).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (48),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (48).jpg,train
+Seborrheic Dermatitis (SD),P_339,SD (49),55.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (49).jpg,train
+Seborrheic Dermatitis (SD),P_340,SD (50),32.0,Female,Neck,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (50).jpg,train
+Seborrheic Dermatitis (SD),P_340,SD (51),32.0,Female,Neck,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (51).jpg,train
+Seborrheic Dermatitis (SD),P_341,SD (52),35.0,Female,Toe_Nail,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (52).jpg,train
+Seborrheic Dermatitis (SD),P_341,SD (53),35.0,Female,Toe_Nail,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (53).jpg,train
+Seborrheic Dermatitis (SD),P_341,SD (54),35.0,Female,Toe_Nail,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (54).jpg,train
+Seborrheic Dermatitis (SD),P_341,SD (55),35.0,Female,Leg,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (55).jpg,train
+Seborrheic Dermatitis (SD),P_341,SD (56),35.0,Female,Leg,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (56).jpg,train
+Seborrheic Dermatitis (SD),P_342,SD (57),40.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (57).jpg,val
+Seborrheic Dermatitis (SD),P_342,SD (58),40.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (58).jpg,val
+Seborrheic Dermatitis (SD),P_342,SD (59),40.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (59).jpg,val
+Seborrheic Dermatitis (SD),P_343,SD (60),50.0,Female,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (60).jpg,train
+Seborrheic Dermatitis (SD),P_343,SD (61),50.0,Female,Face,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (61).jpg,train
+Seborrheic Dermatitis (SD),P_344,SD (62),1.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (62).jpg,train
+Seborrheic Dermatitis (SD),P_344,SD (63),1.0,Male,Head,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (63).jpg,train
+Seborrheic Dermatitis (SD),P_345,SD (64),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (64).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (65),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (65).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (66),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (66).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (67),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (67).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (68),0.08,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (68).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (69),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (69).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (70),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (70).jpg,val
+Seborrheic Dermatitis (SD),P_345,SD (71),0.06,Male,Head & Forehead,Seborrheic Dermatitis,dataset_used/val/Seborrheic Dermatitis/SD (71).jpg,val
+Seborrheic Dermatitis (SD),P_346,SD (72),65.0,Male,Neck,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (72).jpg,train
+Seborrheic Dermatitis (SD),P_347,SD (73),25.0,Male,Back,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (73).jpg,test
+Seborrheic Dermatitis (SD),P_347,SD (74),25.0,Male,Back,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (74).jpg,test
+Seborrheic Dermatitis (SD),P_347,SD (75),25.0,Male,Back,Seborrheic Dermatitis,dataset_used/test/Seborrheic Dermatitis/SD (75).jpg,test
+Seborrheic Dermatitis (SD),P_348,SD (76),30.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (76).jpg,train
+Seborrheic Dermatitis (SD),P_348,SD (77),30.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (77).jpg,train
+Seborrheic Dermatitis (SD),P_348,SD (78),30.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (78).jpg,train
+Seborrheic Dermatitis (SD),P_348,SD (79),30.0,Female,Forearm,Seborrheic Dermatitis,dataset_used/train/Seborrheic Dermatitis/SD (79).jpg,train
+Tinea Corporis (TC),P_349,TC (1),18.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (1).jpg,train
+Tinea Corporis (TC),P_349,TC (2),18.0,Female,Foot,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (2).jpg,train
+Tinea Corporis (TC),P_349,TC (3),18.0,Female,Foot,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (3).jpg,train
+Tinea Corporis (TC),P_349,TC (4),18.0,Female,Foot,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (4).jpg,train
+Tinea Corporis (TC),P_349,TC (5),18.0,Female,Foot,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (5).jpg,train
+Tinea Corporis (TC),P_350,TC (6),60.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (6).jpg,train
+Tinea Corporis (TC),P_350,TC (7),60.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (7).jpg,train
+Tinea Corporis (TC),P_351,TC (8),24.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (8).jpg,val
+Tinea Corporis (TC),P_351,TC (9),24.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (9).jpg,val
+Tinea Corporis (TC),P_351,TC (10),24.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (10).jpg,val
+Tinea Corporis (TC),P_352,TC (11),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (11).jpg,train
+Tinea Corporis (TC),P_352,TC (12),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (12).jpg,train
+Tinea Corporis (TC),P_352,TC (13),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (13).jpg,train
+Tinea Corporis (TC),P_353,TC (14),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (14).jpg,train
+Tinea Corporis (TC),P_353,TC (15),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (15).jpg,train
+Tinea Corporis (TC),P_353,TC (16),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (16).jpg,train
+Tinea Corporis (TC),P_353,TC (17),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (17).jpg,train
+Tinea Corporis (TC),P_353,TC (18),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (18).jpg,train
+Tinea Corporis (TC),P_353,TC (19),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (19).jpg,train
+Tinea Corporis (TC),P_354,TC (20),43.0,Female,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (20).jpg,test
+Tinea Corporis (TC),P_354,TC (21),43.0,Female,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (21).jpg,test
+Tinea Corporis (TC),P_355,TC (22),54.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (22).jpg,train
+Tinea Corporis (TC),P_355,TC (23),54.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (23).jpg,train
+Tinea Corporis (TC),P_355,TC (24),54.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (24).jpg,train
+Tinea Corporis (TC),P_356,TC (25),40.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (25).jpg,train
+Tinea Corporis (TC),P_356,TC (26),40.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (26).jpg,train
+Tinea Corporis (TC),P_356,TC (27),40.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (27).jpg,train
+Tinea Corporis (TC),P_356,TC (28),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (28).jpg,train
+Tinea Corporis (TC),P_357,TC (29),60.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (29).jpg,train
+Tinea Corporis (TC),P_357,TC (30),60.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (30).jpg,train
+Tinea Corporis (TC),P_357,TC (31),60.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (31).jpg,train
+Tinea Corporis (TC),P_357,TC (32),60.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (32).jpg,train
+Tinea Corporis (TC),P_357,TC (33),60.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (33).jpg,train
+Tinea Corporis (TC),P_358,TC (34),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (34).jpg,train
+Tinea Corporis (TC),P_359,TC (35),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (35).jpg,train
+Tinea Corporis (TC),P_358,TC (36),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (36).jpg,train
+Tinea Corporis (TC),P_359,TC (37),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (37).jpg,train
+Tinea Corporis (TC),P_359,TC (38),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (38).jpg,train
+Tinea Corporis (TC),P_359,TC (39),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (39).jpg,train
+Tinea Corporis (TC),P_359,TC (40),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (40).jpg,train
+Tinea Corporis (TC),P_359,TC (41),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (41).jpg,train
+Tinea Corporis (TC),P_359,TC (42),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (42).jpg,train
+Tinea Corporis (TC),P_359,TC (43),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (43).jpg,train
+Tinea Corporis (TC),P_359,TC (44),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (44).jpg,train
+Tinea Corporis (TC),P_359,TC (45),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (45).jpg,train
+Tinea Corporis (TC),P_359,TC (46),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (46).jpg,train
+Tinea Corporis (TC),P_359,TC (47),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (47).jpg,train
+Tinea Corporis (TC),P_359,TC (48),50.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (48).jpg,train
+Tinea Corporis (TC),P_359,TC (49),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (49).jpg,train
+Tinea Corporis (TC),P_359,TC (50),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (50).jpg,train
+Tinea Corporis (TC),P_359,TC (51),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (51).jpg,train
+Tinea Corporis (TC),P_359,TC (52),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (52).jpg,train
+Tinea Corporis (TC),P_360,TC (53),70.0,Female,Chest,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (53).jpg,train
+Tinea Corporis (TC),P_361,TC (54),30.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (54).jpg,train
+Tinea Corporis (TC),P_361,TC (55),30.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (55).jpg,train
+Tinea Corporis (TC),P_362,TC (56),27.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (56).jpg,train
+Tinea Corporis (TC),P_362,TC (57),27.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (57).jpg,train
+Tinea Corporis (TC),P_362,TC (58),27.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (58).jpg,train
+Tinea Corporis (TC),P_363,TC (59),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (59).jpg,train
+Tinea Corporis (TC),P_363,TC (60),50.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (60).jpg,train
+Tinea Corporis (TC),P_363,TC (61),50.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (61).jpg,train
+Tinea Corporis (TC),P_363,TC (62),50.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (62).jpg,train
+Tinea Corporis (TC),P_364,TC (63),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (63).jpg,train
+Tinea Corporis (TC),P_364,TC (64),23.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (64).jpg,train
+Tinea Corporis (TC),P_364,TC (65),23.0,Female,Neck,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (65).jpg,train
+Tinea Corporis (TC),P_365,TC (66),60.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (66).jpg,train
+Tinea Corporis (TC),P_365,TC (67),60.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (67).jpg,train
+Tinea Corporis (TC),P_365,TC (68),60.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (68).jpg,train
+Tinea Corporis (TC),P_365,TC (69),60.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (69).jpg,train
+Tinea Corporis (TC),P_365,TC (70),60.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (70).jpg,train
+Tinea Corporis (TC),P_366,TC (71),35.0,Female,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (71).jpg,val
+Tinea Corporis (TC),P_366,TC (72),35.0,Female,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (72).jpg,val
+Tinea Corporis (TC),P_366,TC (73),35.0,Female,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (73).jpg,val
+Tinea Corporis (TC),P_367,TC (74),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (74).jpg,train
+Tinea Corporis (TC),P_367,TC (75),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (75).jpg,train
+Tinea Corporis (TC),P_367,TC (76),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (76).jpg,train
+Tinea Corporis (TC),P_367,TC (77),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (77).jpg,train
+Tinea Corporis (TC),P_367,TC (78),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (78).jpg,train
+Tinea Corporis (TC),P_367,TC (79),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (79).jpg,train
+Tinea Corporis (TC),P_367,TC (80),54.0,Female,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (80).jpg,train
+Tinea Corporis (TC),P_368,TC (81),21.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (81).jpg,train
+Tinea Corporis (TC),P_368,TC (82),21.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (82).jpg,train
+Tinea Corporis (TC),P_369,TC (83),50.0,Female,Face,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (83).jpg,test
+Tinea Corporis (TC),P_369,TC (84),50.0,Female,Face,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (84).jpg,test
+Tinea Corporis (TC),P_370,TC (85),48.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (85).jpg,train
+Tinea Corporis (TC),P_371,TC (86),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (86).jpg,test
+Tinea Corporis (TC),P_371,TC (87),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (87).jpg,test
+Tinea Corporis (TC),P_371,TC (88),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (88).jpg,test
+Tinea Corporis (TC),P_371,TC (89),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (89).jpg,test
+Tinea Corporis (TC),P_371,TC (90),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (90).jpg,test
+Tinea Corporis (TC),P_371,TC (91),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (91).jpg,test
+Tinea Corporis (TC),P_371,TC (92),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (92).jpg,test
+Tinea Corporis (TC),P_371,TC (93),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (93).jpg,test
+Tinea Corporis (TC),P_371,TC (94),60.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (94).jpg,test
+Tinea Corporis (TC),P_372,TC (95),23.0,Male,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (95).jpg,val
+Tinea Corporis (TC),P_372,TC (96),23.0,Male,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (96).jpg,val
+Tinea Corporis (TC),P_373,TC (97),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (97).jpg,val
+Tinea Corporis (TC),P_373,TC (98),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (98).jpg,val
+Tinea Corporis (TC),P_373,TC (99),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (99).jpg,val
+Tinea Corporis (TC),P_373,TC (100),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (100).jpg,val
+Tinea Corporis (TC),P_373,TC (101),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (101).jpg,val
+Tinea Corporis (TC),P_373,TC (102),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (102).jpg,val
+Tinea Corporis (TC),P_373,TC (103),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (103).jpg,val
+Tinea Corporis (TC),P_373,TC (104),36.0,Female,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (104).jpg,val
+Tinea Corporis (TC),P_374,TC (105),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (105).jpg,train
+Tinea Corporis (TC),P_374,TC (106),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (106).jpg,train
+Tinea Corporis (TC),P_374,TC (107),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (107).jpg,train
+Tinea Corporis (TC),P_374,TC (108),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (108).jpg,train
+Tinea Corporis (TC),P_374,TC (109),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (109).jpg,train
+Tinea Corporis (TC),P_374,TC (110),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (110).jpg,train
+Tinea Corporis (TC),P_374,TC (111),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (111).jpg,train
+Tinea Corporis (TC),P_374,TC (112),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (112).jpg,train
+Tinea Corporis (TC),P_374,TC (113),35.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (113).jpg,train
+Tinea Corporis (TC),P_375,TC (114),36.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (114).jpg,train
+Tinea Corporis (TC),P_375,TC (115),36.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (115).jpg,train
+Tinea Corporis (TC),P_375,TC (116),36.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (116).jpg,train
+Tinea Corporis (TC),P_375,TC (117),36.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (117).jpg,train
+Tinea Corporis (TC),P_376,TC (118),44.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (118).jpg,train
+Tinea Corporis (TC),P_376,TC (119),44.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (119).jpg,train
+Tinea Corporis (TC),P_376,TC (120),44.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (120).jpg,train
+Tinea Corporis (TC),P_377,TC (121),19.0,Female,Arm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (121).jpg,test
+Tinea Corporis (TC),P_377,TC (122),19.0,Female,Arm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (122).jpg,test
+Tinea Corporis (TC),P_377,TC (123),19.0,Female,Arm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (123).jpg,test
+Tinea Corporis (TC),P_377,TC (124),19.0,Female,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (124).jpg,test
+Tinea Corporis (TC),P_377,TC (125),19.0,Female,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (125).jpg,test
+Tinea Corporis (TC),P_378,TC (126),16.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (126).jpg,train
+Tinea Corporis (TC),P_378,TC (127),16.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (127).jpg,train
+Tinea Corporis (TC),P_378,TC (128),16.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (128).jpg,train
+Tinea Corporis (TC),P_379,TC (129),14.0,Male,Neck,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (129).jpg,val
+Tinea Corporis (TC),P_379,TC (130),14.0,Male,Neck,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (130).jpg,val
+Tinea Corporis (TC),P_379,TC (131),14.0,Male,Neck,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (131).jpg,val
+Tinea Corporis (TC),P_379,TC (132),14.0,Male,Neck,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (132).jpg,val
+Tinea Corporis (TC),P_380,TC (133),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (133).jpg,test
+Tinea Corporis (TC),P_380,TC (134),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (134).jpg,test
+Tinea Corporis (TC),P_380,TC (135),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (135).jpg,test
+Tinea Corporis (TC),P_380,TC (136),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (136).jpg,test
+Tinea Corporis (TC),P_380,TC (137),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (137).jpg,test
+Tinea Corporis (TC),P_380,TC (138),9.0,Male,Face,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (138).jpg,test
+Tinea Corporis (TC),P_380,TC (139),9.0,Male,Face,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (139).jpg,test
+Tinea Corporis (TC),P_380,TC (140),9.0,Male,Face,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (140).jpg,test
+Tinea Corporis (TC),P_380,TC (141),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (141).jpg,test
+Tinea Corporis (TC),P_380,TC (142),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (142).jpg,test
+Tinea Corporis (TC),P_380,TC (143),9.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (143).jpg,test
+Tinea Corporis (TC),P_381,TC (144),12.0,Male,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (144).jpg,val
+Tinea Corporis (TC),P_381,TC (145),12.0,Male,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (145).jpg,val
+Tinea Corporis (TC),P_382,TC (146),60.0,Female,Neck,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (146).jpg,train
+Tinea Corporis (TC),P_382,TC (147),60.0,Female,Neck,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (147).jpg,train
+Tinea Corporis (TC),P_383,TC (148),16.0,Male,Face,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (148).jpg,val
+Tinea Corporis (TC),P_384,TC (149),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (149).jpg,train
+Tinea Corporis (TC),P_384,TC (150),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (150).jpg,train
+Tinea Corporis (TC),P_384,TC (151),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (151).jpg,train
+Tinea Corporis (TC),P_384,TC (152),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (152).jpg,train
+Tinea Corporis (TC),P_384,TC (153),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (153).jpg,train
+Tinea Corporis (TC),P_384,TC (154),70.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (154).jpg,train
+Tinea Corporis (TC),P_385,TC (155),6.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (155).jpg,test
+Tinea Corporis (TC),P_385,TC (156),6.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (156).jpg,test
+Tinea Corporis (TC),P_385,TC (157),6.0,Female,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (157).jpg,test
+Tinea Corporis (TC),P_386,TC (158),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (158).jpg,train
+Tinea Corporis (TC),P_386,TC (159),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (159).jpg,train
+Tinea Corporis (TC),P_387,TC (160),35.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (160).jpg,train
+Tinea Corporis (TC),P_387,TC (161),35.0,Female,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (161).jpg,train
+Tinea Corporis (TC),P_388,TC (162),28.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (162).jpg,train
+Tinea Corporis (TC),P_388,TC (163),28.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (163).jpg,train
+Tinea Corporis (TC),P_388,TC (164),28.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (164).jpg,train
+Tinea Corporis (TC),P_388,TC (165),28.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (165).jpg,train
+Tinea Corporis (TC),P_388,TC (166),28.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (166).jpg,train
+Tinea Corporis (TC),P_389,TC (167),35.0,Male,Underarm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (167).jpg,train
+Tinea Corporis (TC),P_389,TC (168),35.0,Male,Underarm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (168).jpg,train
+Tinea Corporis (TC),P_390,TC (169),29.0,Male,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (169).jpg,test
+Tinea Corporis (TC),P_390,TC (170),29.0,Male,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (170).jpg,test
+Tinea Corporis (TC),P_390,TC (171),29.0,Male,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (171).jpg,test
+Tinea Corporis (TC),P_390,TC (172),29.0,Male,Forearm,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (172).jpg,test
+Tinea Corporis (TC),P_391,TC (173),27.0,Female,Forehead,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (173).jpg,train
+Tinea Corporis (TC),P_391,TC (174),27.0,Female,Forehead,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (174).jpg,train
+Tinea Corporis (TC),P_391,TC (175),27.0,Female,Forehead,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (175).jpg,train
+Tinea Corporis (TC),P_392,TC (176),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (176).jpg,train
+Tinea Corporis (TC),P_392,TC (177),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (177).jpg,train
+Tinea Corporis (TC),P_392,TC (178),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (178).jpg,train
+Tinea Corporis (TC),P_392,TC (179),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (179).jpg,train
+Tinea Corporis (TC),P_392,TC (180),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (180).jpg,train
+Tinea Corporis (TC),P_392,TC (181),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (181).jpg,train
+Tinea Corporis (TC),P_393,TC (182),34.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (182).jpg,train
+Tinea Corporis (TC),P_394,TC (183),8.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (183).jpg,test
+Tinea Corporis (TC),P_394,TC (184),8.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (184).jpg,test
+Tinea Corporis (TC),P_394,TC (185),8.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (185).jpg,test
+Tinea Corporis (TC),P_394,TC (186),8.0,Male,Belly,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (186).jpg,test
+Tinea Corporis (TC),P_395,TC (187),0.3,Male,Chest,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (187).jpg,train
+Tinea Corporis (TC),P_396,TC (188),26.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (188).jpg,train
+Tinea Corporis (TC),P_396,TC (189),26.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (189).jpg,train
+Tinea Corporis (TC),P_396,TC (190),26.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (190).jpg,train
+Tinea Corporis (TC),P_397,TC (191),21.0,Female,Toe,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (191).jpg,test
+Tinea Corporis (TC),P_397,TC (192),21.0,Female,Toe,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (192).jpg,test
+Tinea Corporis (TC),P_398,TC (193),16.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (193).jpg,train
+Tinea Corporis (TC),P_398,TC (194),16.0,Male,Leg,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (194).jpg,train
+Tinea Corporis (TC),P_399,TC (195),37.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (195).jpg,train
+Tinea Corporis (TC),P_399,TC (196),37.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (196).jpg,train
+Tinea Corporis (TC),P_400,TC (197),67.0,Male,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (197).jpg,val
+Tinea Corporis (TC),P_400,TC (198),67.0,Male,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (198).jpg,val
+Tinea Corporis (TC),P_400,TC (199),67.0,Male,Forearm,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (199).jpg,val
+Tinea Corporis (TC),P_401,TC (200),24.0,Male,Belly,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (200).jpg,val
+Tinea Corporis (TC),P_402,TC (201),20.0,Male,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (201).jpg,train
+Tinea Corporis (TC),P_402,TC (202),20.0,Male,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (202).jpg,train
+Tinea Corporis (TC),P_402,TC (203),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (203).jpg,train
+Tinea Corporis (TC),P_403,TC (204),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (204).jpg,train
+Tinea Corporis (TC),P_403,TC (205),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (205).jpg,train
+Tinea Corporis (TC),P_403,TC (206),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (206).jpg,train
+Tinea Corporis (TC),P_403,TC (207),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (207).jpg,train
+Tinea Corporis (TC),P_403,TC (208),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (208).jpg,train
+Tinea Corporis (TC),P_403,TC (209),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (209).jpg,train
+Tinea Corporis (TC),P_403,TC (210),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (210).jpg,train
+Tinea Corporis (TC),P_403,TC (211),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (211).jpg,train
+Tinea Corporis (TC),P_403,TC (212),60.0,Male,Back,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (212).jpg,train
+Tinea Corporis (TC),P_404,TC (213),30.0,Male,Shoulder,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (213).jpg,train
+Tinea Corporis (TC),P_404,TC (214),30.0,Male,Shoulder,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (214).jpg,train
+Tinea Corporis (TC),P_405,TC (215),37.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (215).jpg,train
+Tinea Corporis (TC),P_405,TC (216),37.0,Male,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (216).jpg,train
+Tinea Corporis (TC),P_406,TC (217),53.0,Female,Foot,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (217).jpg,val
+Tinea Corporis (TC),P_406,TC (218),35.0,Female,Foot,Tinea Corporis,dataset_used/val/Tinea Corporis/TC (218).jpg,val
+Tinea Corporis (TC),P_407,TC (219),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (219).jpg,train
+Tinea Corporis (TC),P_407,TC (220),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (220).jpg,train
+Tinea Corporis (TC),P_407,TC (221),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (221).jpg,train
+Tinea Corporis (TC),P_407,TC (222),45.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (222).jpg,train
+Tinea Corporis (TC),P_408,TC (223),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (223).jpg,train
+Tinea Corporis (TC),P_408,TC (224),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (224).jpg,train
+Tinea Corporis (TC),P_408,TC (225),40.0,Male,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (225).jpg,train
+Tinea Corporis (TC),P_409,TC (226),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (226).jpg,train
+Tinea Corporis (TC),P_409,TC (227),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (227).jpg,train
+Tinea Corporis (TC),P_409,TC (228),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (228).jpg,train
+Tinea Corporis (TC),P_409,TC (229),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (229).jpg,train
+Tinea Corporis (TC),P_409,TC (230),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (230).jpg,train
+Tinea Corporis (TC),P_409,TC (231),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (231).jpg,train
+Tinea Corporis (TC),P_409,TC (232),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (232).jpg,train
+Tinea Corporis (TC),P_409,TC (233),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (233).jpg,train
+Tinea Corporis (TC),P_409,TC (234),60.0,Male,Shin,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (234).jpg,train
+Tinea Corporis (TC),P_410,TC (235),40.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (235).jpg,train
+Tinea Corporis (TC),P_410,TC (236),40.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (236).jpg,train
+Tinea Corporis (TC),P_410,TC (237),40.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (237).jpg,train
+Tinea Corporis (TC),P_410,TC (238),40.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (238).jpg,train
+Tinea Corporis (TC),P_410,TC (239),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (239).jpg,train
+Tinea Corporis (TC),P_410,TC (240),40.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (240).jpg,train
+Tinea Corporis (TC),P_411,TC (241),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (241).jpg,train
+Tinea Corporis (TC),P_411,TC (242),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (242).jpg,train
+Tinea Corporis (TC),P_411,TC (243),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (243).jpg,train
+Tinea Corporis (TC),P_411,TC (244),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (244).jpg,train
+Tinea Corporis (TC),P_411,TC (245),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (245).jpg,train
+Tinea Corporis (TC),P_411,TC (246),6.0,Female,Lower Abdomen,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (246).jpg,train
+Tinea Corporis (TC),P_412,TC (247),25.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (247).jpg,train
+Tinea Corporis (TC),P_412,TC (248),25.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (248).jpg,train
+Tinea Corporis (TC),P_412,TC (249),25.0,Female,Belly,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (249).jpg,train
+Tinea Corporis (TC),P_413,TC (250),60.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (250).jpg,train
+Tinea Corporis (TC),P_413,TC (251),60.0,Female,Face,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (251).jpg,train
+Tinea Corporis (TC),P_414,TC (252),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (252).jpg,train
+Tinea Corporis (TC),P_414,TC (253),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (253).jpg,train
+Tinea Corporis (TC),P_414,TC (254),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (254).jpg,train
+Tinea Corporis (TC),P_414,TC (255),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (255).jpg,train
+Tinea Corporis (TC),P_414,TC (256),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (256).jpg,train
+Tinea Corporis (TC),P_414,TC (257),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (257).jpg,train
+Tinea Corporis (TC),P_414,TC (258),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (258).jpg,train
+Tinea Corporis (TC),P_414,TC (259),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (259).jpg,train
+Tinea Corporis (TC),P_414,TC (260),63.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (260).jpg,train
+Tinea Corporis (TC),P_415,TC (261),64.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (261).jpg,train
+Tinea Corporis (TC),P_415,TC (262),64.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (262).jpg,train
+Tinea Corporis (TC),P_415,TC (263),64.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (263).jpg,train
+Tinea Corporis (TC),P_415,TC (264),64.0,Female,Arm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (264).jpg,train
+Tinea Corporis (TC),P_415,TC (265),64.0,Female,Forearm,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (265).jpg,train
+Tinea Corporis (TC),P_415,TC (266),64.0,Female,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (266).jpg,train
+Tinea Corporis (TC),P_415,TC (267),64.0,Female,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (267).jpg,train
+Tinea Corporis (TC),P_415,TC (268),64.0,Female,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (268).jpg,train
+Tinea Corporis (TC),P_415,TC (269),64.0,Female,Hand,Tinea Corporis,dataset_used/train/Tinea Corporis/TC (269).jpg,train
+Tinea Corporis (TC),P_416,TC (270),12.0,Male,Chest,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (270).jpg,test
+Tinea Corporis (TC),P_416,TC (271),12.0,Male,Chest,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (271).jpg,test
+Tinea Corporis (TC),P_416,TC (272),12.0,Male,Chest,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (272).jpg,test
+Tinea Corporis (TC),P_416,TC (273),12.0,Male,Shoulder,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (273).jpg,test
+Tinea Corporis (TC),P_416,TC (274),12.0,Male,Shoulder,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (274).jpg,test
+Tinea Corporis (TC),P_416,TC (275),12.0,Male,Neck,Tinea Corporis,dataset_used/test/Tinea Corporis/TC (275).jpg,test
